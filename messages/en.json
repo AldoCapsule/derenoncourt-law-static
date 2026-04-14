@@ -1,0 +1,192 @@
+{
+  "Metadata": {
+    "title": "Derenoncourt Law — Accessible Legal Services",
+    "description": "Bilingual legal services across Canada. International trade, IP & tech, corporate law, and general legal services. Free initial consultation."
+  },
+  "Nav": {
+    "home": "Home",
+    "about": "About",
+    "practiceAreas": "Practice Areas",
+    "services": "Services",
+    "testimonials": "Testimonials",
+    "resources": "Resources",
+    "contact": "Contact",
+    "freeConsultation": "Free Consultation"
+  },
+  "Hero": {
+    "title": "Justice Accessible to All",
+    "subtitle": "Expert legal counsel at fair, transparent prices. Bilingual service across all Canadian provinces.",
+    "cta": "Book a Free Consultation",
+    "learnMore": "Learn More"
+  },
+  "ValueBar": {
+    "rates": "Accessible Rates",
+    "bilingual": "Bilingual Service",
+    "crossBorder": "Cross-Border Expertise"
+  },
+  "PracticeAreas": {
+    "title": "Practice Areas",
+    "subtitle": "Comprehensive legal services tailored to your needs",
+    "internationalTrade": {
+      "title": "International Trade",
+      "description": "Cross-border transactions, trade compliance, import/export regulations, and customs law."
+    },
+    "ipTech": {
+      "title": "IP & Tech Law",
+      "description": "AI regulation, SaaS agreements, patents, trademarks, data privacy, and technology contracts."
+    },
+    "corporateBusiness": {
+      "title": "Corporate & Business",
+      "description": "Incorporation, shareholder agreements, mergers & acquisitions, and commercial contracts."
+    },
+    "generalLegal": {
+      "title": "General Legal Services",
+      "description": "Criminal defense, real estate transactions, wills & estates, and general counsel."
+    },
+    "learnMore": "Learn More"
+  },
+  "Pricing": {
+    "title": "Transparent, Accessible Pricing",
+    "subtitle": "We believe everyone deserves quality legal representation",
+    "freeConsultation": "Free Initial Consultation",
+    "freeConsultationDesc": "Discuss your legal needs with no obligation or cost.",
+    "flatFee": "Flat-Fee Packages",
+    "flatFeeDesc": "Know your costs upfront. No surprises, no hidden fees.",
+    "competitive": "Competitive Hourly Rates",
+    "competitiveDesc": "When flat fees don't apply, our rates remain well below market average.",
+    "viewServices": "View All Services"
+  },
+  "Testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Trust built through results"
+  },
+  "CTA": {
+    "title": "Ready to Discuss Your Legal Needs?",
+    "subtitle": "Book a free consultation today. No obligation, no cost.",
+    "button": "Book Your Free Consultation"
+  },
+  "About": {
+    "title": "About Marie Goethie Derenoncourt",
+    "bio": "Marie Goethie Derenoncourt is the founding lawyer of Derenoncourt Law, a bilingual legal practice serving clients across all Canadian provinces including Quebec. With expertise spanning international trade, intellectual property, technology law, corporate matters, and general legal services, she is committed to making quality legal counsel accessible to everyone.",
+    "philosophy": "Our Philosophy",
+    "philosophyText": "We believe that access to justice should not be a privilege. Legal services should be transparent, affordable, and delivered in the language you are most comfortable with. That is why we offer free initial consultations and flat-fee packages — so you always know what to expect.",
+    "jurisdictions": "Jurisdictions",
+    "jurisdictionsText": "Licensed to practice in all Canadian provinces, including Quebec's civil law jurisdiction. We serve clients in both English and French.",
+    "growing": "A Growing Team",
+    "growingText": "Derenoncourt Law is growing. We are building a team of dedicated legal professionals committed to accessible, cross-border legal services."
+  },
+  "Services": {
+    "title": "Our Services",
+    "subtitle": "Clear pricing. No surprises.",
+    "freeConsultation": "Free Initial Consultation",
+    "freeConsultationDesc": "A no-obligation meeting to understand your legal needs and how we can help.",
+    "flatFeeTitle": "Flat-Fee Packages",
+    "hourlyTitle": "Competitive Hourly Rates",
+    "hourlyDesc": "For complex matters that require ongoing attention, we offer hourly rates well below the market average. You will always receive a clear estimate before we begin.",
+    "packages": {
+      "incorporation": {
+        "title": "Business Incorporation",
+        "description": "Federal or provincial incorporation, articles, initial resolutions, and minute book setup."
+      },
+      "contractReview": {
+        "title": "Contract Review",
+        "description": "Thorough review and markup of commercial contracts, NDAs, and service agreements."
+      },
+      "trademark": {
+        "title": "Trademark Filing",
+        "description": "Canadian trademark search, application preparation, and filing with CIPO."
+      },
+      "realEstate": {
+        "title": "Real Estate Closing",
+        "description": "Residential purchase or sale closing, title review, and document preparation."
+      }
+    },
+    "contactForPricing": "Contact us for pricing",
+    "getStarted": "Get Started"
+  },
+  "Contact": {
+    "title": "Contact Us",
+    "subtitle": "We would love to hear from you",
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "practiceArea": "Practice Area",
+      "selectArea": "Select a practice area",
+      "language": "Preferred Language",
+      "message": "Message",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully! We will be in touch shortly.",
+      "error": "Something went wrong. Please try again or call us directly."
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "address": "Address",
+      "hours": "Business Hours",
+      "hoursValue": "Monday – Friday, 9:00 AM – 5:00 PM ET"
+    },
+    "cta": "Book Your Free Consultation"
+  },
+  "Footer": {
+    "description": "Bilingual legal services across all Canadian provinces. Accessible, transparent, and dedicated to your rights.",
+    "practiceAreas": "Practice Areas",
+    "quickLinks": "Quick Links",
+    "legal": "Legal",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "disclaimer": "Disclaimer",
+    "copyright": "© {year} Derenoncourt Law. All rights reserved.",
+    "barNotice": "Marie Goethie Derenoncourt — Member of the Barreau du Québec",
+    "disclaimerNotice": "This website is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by visiting this site."
+  },
+  "Disclaimer": {
+    "title": "Legal Disclaimer",
+    "noRelationship": "No Attorney-Client Relationship",
+    "noRelationshipText": "Visiting this website, sending an inquiry through the contact form, or communicating with Derenoncourt Law through any medium does not create a lawyer-client relationship. A lawyer-client relationship is only established through a signed engagement letter.",
+    "results": "No Guarantee of Results",
+    "resultsText": "Past results do not guarantee future outcomes. Every legal matter is unique, and results depend on the specific facts and circumstances of each case.",
+    "informational": "Informational Purposes Only",
+    "informationalText": "The content on this website is provided for general informational purposes only and does not constitute legal advice. You should consult with a qualified lawyer for advice specific to your situation.",
+    "jurisdiction": "Jurisdictional Scope",
+    "jurisdictionText": "Marie Goethie Derenoncourt is licensed to practice law in all Canadian provinces, including Quebec. Legal services outside these jurisdictions are provided in collaboration with licensed local counsel.",
+    "pricing": "Pricing Disclaimer",
+    "pricingText": "Flat-fee pricing applies to specified standard services only. Complex matters may require custom quotes based on scope and complexity. All fees will be clearly communicated and agreed upon before any work begins."
+  },
+  "Privacy": {
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: {date}",
+    "intro": "Derenoncourt Law (\"we\", \"us\", or \"our\") is committed to protecting your privacy. This Privacy Policy describes how we collect, use, and protect your personal information.",
+    "collection": "Information We Collect",
+    "collectionText": "We collect information you voluntarily provide through our contact form: your name, email address, phone number, and the details of your legal inquiry. We also collect basic analytics data about website visits using privacy-friendly analytics.",
+    "use": "How We Use Your Information",
+    "useText": "We use your information to respond to your inquiries, schedule consultations, and provide legal services. We do not sell, rent, or share your personal information with third parties except as required by law.",
+    "protection": "Data Protection",
+    "protectionText": "We implement appropriate security measures to protect your personal information. However, no method of electronic transmission or storage is 100% secure.",
+    "rights": "Your Rights",
+    "rightsText": "Under PIPEDA (Canada) and Quebec's Law 25, you have the right to access, correct, and request deletion of your personal information. To exercise these rights, contact our Privacy Officer.",
+    "cookies": "Cookies",
+    "cookiesText": "We use only essential cookies for website functionality. Analytics cookies require your explicit consent and can be declined without affecting your use of the website.",
+    "officer": "Privacy Officer",
+    "officerText": "Marie Goethie Derenoncourt serves as our Privacy Officer. For privacy-related inquiries, contact us at the information provided on our Contact page.",
+    "changes": "Changes to This Policy",
+    "changesText": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date."
+  },
+  "Terms": {
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: {date}",
+    "acceptance": "Acceptance of Terms",
+    "acceptanceText": "By accessing and using this website, you accept and agree to be bound by these Terms of Service.",
+    "use": "Use of Website",
+    "useText": "This website is provided for informational purposes only. The content does not constitute legal advice and should not be relied upon as such.",
+    "ip": "Intellectual Property",
+    "ipText": "All content on this website, including text, graphics, logos, and design, is the property of Derenoncourt Law and is protected by applicable intellectual property laws.",
+    "limitation": "Limitation of Liability",
+    "limitationText": "Derenoncourt Law shall not be liable for any damages arising from the use of this website or the information contained herein.",
+    "governing": "Governing Law",
+    "governingText": "These Terms are governed by the laws of the Province of Quebec and the federal laws of Canada applicable therein.",
+    "changes": "Changes to Terms",
+    "changesText": "We reserve the right to modify these Terms at any time. Changes take effect immediately upon posting."
+  }
+}

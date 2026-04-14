@@ -1,0 +1,192 @@
+{
+  "Metadata": {
+    "title": "Derenoncourt Droit — Services juridiques accessibles",
+    "description": "Services juridiques bilingues à travers le Canada. Commerce international, PI et technologie, droit corporatif et services juridiques généraux. Consultation initiale gratuite."
+  },
+  "Nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "practiceAreas": "Domaines de pratique",
+    "services": "Services",
+    "testimonials": "Témoignages",
+    "resources": "Ressources",
+    "contact": "Contact",
+    "freeConsultation": "Consultation gratuite"
+  },
+  "Hero": {
+    "title": "La justice accessible à tous",
+    "subtitle": "Conseils juridiques experts à des prix justes et transparents. Service bilingue dans toutes les provinces canadiennes.",
+    "cta": "Réserver une consultation gratuite",
+    "learnMore": "En savoir plus"
+  },
+  "ValueBar": {
+    "rates": "Tarifs accessibles",
+    "bilingual": "Service bilingue",
+    "crossBorder": "Expertise transfrontalière"
+  },
+  "PracticeAreas": {
+    "title": "Domaines de pratique",
+    "subtitle": "Des services juridiques complets adaptés à vos besoins",
+    "internationalTrade": {
+      "title": "Commerce international",
+      "description": "Transactions transfrontalières, conformité commerciale, réglementation import/export et droit douanier."
+    },
+    "ipTech": {
+      "title": "PI et droit technologique",
+      "description": "Réglementation de l'IA, contrats SaaS, brevets, marques, protection des données et contrats technologiques."
+    },
+    "corporateBusiness": {
+      "title": "Droit corporatif et des affaires",
+      "description": "Constitution en société, conventions d'actionnaires, fusions et acquisitions, et contrats commerciaux."
+    },
+    "generalLegal": {
+      "title": "Services juridiques généraux",
+      "description": "Droit criminel, transactions immobilières, testaments et successions, et conseils juridiques généraux."
+    },
+    "learnMore": "En savoir plus"
+  },
+  "Pricing": {
+    "title": "Tarification transparente et accessible",
+    "subtitle": "Nous croyons que tous méritent une représentation juridique de qualité",
+    "freeConsultation": "Consultation initiale gratuite",
+    "freeConsultationDesc": "Discutez de vos besoins juridiques sans obligation ni frais.",
+    "flatFee": "Forfaits à tarif fixe",
+    "flatFeeDesc": "Connaissez vos coûts à l'avance. Pas de surprises, pas de frais cachés.",
+    "competitive": "Tarifs horaires compétitifs",
+    "competitiveDesc": "Lorsque les forfaits ne s'appliquent pas, nos tarifs restent bien en dessous de la moyenne du marché.",
+    "viewServices": "Voir tous les services"
+  },
+  "Testimonials": {
+    "title": "Ce que disent nos clients",
+    "subtitle": "La confiance bâtie par les résultats"
+  },
+  "CTA": {
+    "title": "Prêt à discuter de vos besoins juridiques?",
+    "subtitle": "Réservez une consultation gratuite aujourd'hui. Sans obligation, sans frais.",
+    "button": "Réserver votre consultation gratuite"
+  },
+  "About": {
+    "title": "À propos de Marie Goethie Derenoncourt",
+    "bio": "Marie Goethie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit, un cabinet juridique bilingue servant des clients dans toutes les provinces canadiennes, y compris le Québec. Avec une expertise en commerce international, propriété intellectuelle, droit technologique, affaires corporatives et services juridiques généraux, elle s'engage à rendre les conseils juridiques de qualité accessibles à tous.",
+    "philosophy": "Notre philosophie",
+    "philosophyText": "Nous croyons que l'accès à la justice ne devrait pas être un privilège. Les services juridiques doivent être transparents, abordables et offerts dans la langue avec laquelle vous êtes le plus à l'aise. C'est pourquoi nous offrons des consultations initiales gratuites et des forfaits à tarif fixe — pour que vous sachiez toujours à quoi vous attendre.",
+    "jurisdictions": "Juridictions",
+    "jurisdictionsText": "Autorisée à exercer dans toutes les provinces canadiennes, y compris le système de droit civil du Québec. Nous servons nos clients en français et en anglais.",
+    "growing": "Une équipe en croissance",
+    "growingText": "Derenoncourt Droit est en pleine croissance. Nous bâtissons une équipe de professionnels juridiques dévoués, engagés à offrir des services juridiques accessibles et transfrontaliers."
+  },
+  "Services": {
+    "title": "Nos services",
+    "subtitle": "Tarification claire. Pas de surprises.",
+    "freeConsultation": "Consultation initiale gratuite",
+    "freeConsultationDesc": "Une rencontre sans obligation pour comprendre vos besoins juridiques et comment nous pouvons vous aider.",
+    "flatFeeTitle": "Forfaits à tarif fixe",
+    "hourlyTitle": "Tarifs horaires compétitifs",
+    "hourlyDesc": "Pour les dossiers complexes nécessitant un suivi continu, nous offrons des tarifs horaires bien en dessous de la moyenne du marché. Vous recevrez toujours une estimation claire avant que nous commencions.",
+    "packages": {
+      "incorporation": {
+        "title": "Constitution en société",
+        "description": "Constitution fédérale ou provinciale, statuts, résolutions initiales et mise en place du livre des minutes."
+      },
+      "contractReview": {
+        "title": "Révision de contrats",
+        "description": "Révision approfondie et annotation de contrats commerciaux, ententes de confidentialité et contrats de service."
+      },
+      "trademark": {
+        "title": "Dépôt de marque de commerce",
+        "description": "Recherche de marque canadienne, préparation de la demande et dépôt auprès de l'OPIC."
+      },
+      "realEstate": {
+        "title": "Clôture immobilière",
+        "description": "Clôture d'achat ou de vente résidentielle, examen des titres et préparation des documents."
+      }
+    },
+    "contactForPricing": "Contactez-nous pour les tarifs",
+    "getStarted": "Commencer"
+  },
+  "Contact": {
+    "title": "Contactez-nous",
+    "subtitle": "Nous serions ravis de vous entendre",
+    "form": {
+      "name": "Nom complet",
+      "email": "Adresse courriel",
+      "phone": "Numéro de téléphone",
+      "practiceArea": "Domaine de pratique",
+      "selectArea": "Sélectionnez un domaine",
+      "language": "Langue préférée",
+      "message": "Message",
+      "submit": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé avec succès! Nous vous contacterons sous peu.",
+      "error": "Une erreur est survenue. Veuillez réessayer ou nous appeler directement."
+    },
+    "info": {
+      "phone": "Téléphone",
+      "email": "Courriel",
+      "address": "Adresse",
+      "hours": "Heures d'ouverture",
+      "hoursValue": "Lundi – Vendredi, 9h00 – 17h00 HE"
+    },
+    "cta": "Réserver votre consultation gratuite"
+  },
+  "Footer": {
+    "description": "Services juridiques bilingues dans toutes les provinces canadiennes. Accessibles, transparents et dévoués à vos droits.",
+    "practiceAreas": "Domaines de pratique",
+    "quickLinks": "Liens rapides",
+    "legal": "Juridique",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfService": "Conditions d'utilisation",
+    "disclaimer": "Avis juridique",
+    "copyright": "© {year} Derenoncourt Droit. Tous droits réservés.",
+    "barNotice": "Marie Goethie Derenoncourt — Membre du Barreau du Québec",
+    "disclaimerNotice": "Ce site Web est à titre informatif seulement et ne constitue pas un avis juridique. Aucune relation avocat-client n'est créée par la visite de ce site."
+  },
+  "Disclaimer": {
+    "title": "Avis juridique",
+    "noRelationship": "Aucune relation avocat-client",
+    "noRelationshipText": "Visiter ce site Web, envoyer une demande via le formulaire de contact ou communiquer avec Derenoncourt Droit par quelque moyen que ce soit ne crée pas de relation avocat-client. Une relation avocat-client n'est établie que par la signature d'une lettre de mandat.",
+    "results": "Aucune garantie de résultats",
+    "resultsText": "Les résultats passés ne garantissent pas les résultats futurs. Chaque affaire juridique est unique et les résultats dépendent des faits et circonstances spécifiques de chaque cas.",
+    "informational": "À titre informatif seulement",
+    "informationalText": "Le contenu de ce site Web est fourni à des fins d'information générale uniquement et ne constitue pas un avis juridique. Vous devriez consulter un avocat qualifié pour obtenir des conseils adaptés à votre situation.",
+    "jurisdiction": "Portée juridictionnelle",
+    "jurisdictionText": "Marie Goethie Derenoncourt est autorisée à exercer le droit dans toutes les provinces canadiennes, y compris le Québec. Les services juridiques hors de ces juridictions sont fournis en collaboration avec des avocats locaux autorisés.",
+    "pricing": "Avis concernant la tarification",
+    "pricingText": "Les tarifs fixes s'appliquent aux services standards spécifiés uniquement. Les dossiers complexes peuvent nécessiter des devis personnalisés basés sur la portée et la complexité. Tous les honoraires seront clairement communiqués et convenus avant le début de tout travail."
+  },
+  "Privacy": {
+    "title": "Politique de confidentialité",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "intro": "Derenoncourt Droit (« nous ») s'engage à protéger votre vie privée. Cette politique de confidentialité décrit comment nous recueillons, utilisons et protégeons vos renseignements personnels.",
+    "collection": "Renseignements recueillis",
+    "collectionText": "Nous recueillons les renseignements que vous fournissez volontairement via notre formulaire de contact : votre nom, adresse courriel, numéro de téléphone et les détails de votre demande juridique. Nous recueillons également des données analytiques de base sur les visites du site Web à l'aide d'analyses respectueuses de la vie privée.",
+    "use": "Utilisation de vos renseignements",
+    "useText": "Nous utilisons vos renseignements pour répondre à vos demandes, planifier des consultations et fournir des services juridiques. Nous ne vendons, ne louons ni ne partageons vos renseignements personnels avec des tiers, sauf si la loi l'exige.",
+    "protection": "Protection des données",
+    "protectionText": "Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos renseignements personnels. Cependant, aucune méthode de transmission électronique ou de stockage n'est sécuritaire à 100 %.",
+    "rights": "Vos droits",
+    "rightsText": "En vertu de la LPRPDE (Canada) et de la Loi 25 du Québec, vous avez le droit d'accéder à vos renseignements personnels, de les corriger et d'en demander la suppression. Pour exercer ces droits, contactez notre responsable de la protection de la vie privée.",
+    "cookies": "Témoins (cookies)",
+    "cookiesText": "Nous utilisons uniquement des témoins essentiels au fonctionnement du site Web. Les témoins analytiques nécessitent votre consentement explicite et peuvent être refusés sans affecter votre utilisation du site.",
+    "officer": "Responsable de la protection de la vie privée",
+    "officerText": "Marie Goethie Derenoncourt agit comme responsable de la protection de la vie privée. Pour les demandes liées à la confidentialité, contactez-nous aux coordonnées fournies sur notre page Contact.",
+    "changes": "Modifications à cette politique",
+    "changesText": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page avec une date de révision mise à jour."
+  },
+  "Terms": {
+    "title": "Conditions d'utilisation",
+    "lastUpdated": "Dernière mise à jour : {date}",
+    "acceptance": "Acceptation des conditions",
+    "acceptanceText": "En accédant et en utilisant ce site Web, vous acceptez d'être lié par ces conditions d'utilisation.",
+    "use": "Utilisation du site Web",
+    "useText": "Ce site Web est fourni à des fins d'information uniquement. Le contenu ne constitue pas un avis juridique et ne devrait pas être considéré comme tel.",
+    "ip": "Propriété intellectuelle",
+    "ipText": "Tout le contenu de ce site Web, y compris le texte, les graphiques, les logos et le design, est la propriété de Derenoncourt Droit et est protégé par les lois applicables en matière de propriété intellectuelle.",
+    "limitation": "Limitation de responsabilité",
+    "limitationText": "Derenoncourt Droit ne sera pas responsable des dommages découlant de l'utilisation de ce site Web ou des informations qu'il contient.",
+    "governing": "Droit applicable",
+    "governingText": "Ces conditions sont régies par les lois de la province de Québec et les lois fédérales du Canada qui s'y appliquent.",
+    "changes": "Modifications aux conditions",
+    "changesText": "Nous nous réservons le droit de modifier ces conditions à tout moment. Les modifications prennent effet immédiatement dès leur publication."
+  }
+}
