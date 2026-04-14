@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@300;400;500;600;700&display=swap");
+
+@theme {
+  --color-navy: #1B2A4A;
+  --color-navy-light: #2A3D6A;
+  --color-navy-dark: #111D35;
+  --color-gold: #C8963E;
+  --color-gold-light: #D4AC6A;
+  --color-gold-dark: #A67B2E;
+  --color-teal: #2A7D7B;
+  --color-teal-dark: #1F6B69;
+  --color-teal-light: #3A9D9B;
+  --color-offwhite: #FAFAF8;
+  --color-charcoal: #2D2D2D;
+  --font-serif: "DM Serif Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-charcoal);
+  background-color: var(--color-offwhite);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+}
