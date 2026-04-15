@@ -16,7 +16,6 @@ export default function Header() {
     { href: "/about" as const, label: t("about") },
     { href: "/practice-areas" as const, label: t("practiceAreas") },
     { href: "/services" as const, label: t("services") },
-    { href: "/testimonials" as const, label: t("testimonials") },
     { href: "/resources" as const, label: t("resources") },
     { href: "/contact" as const, label: t("contact") },
   ];
