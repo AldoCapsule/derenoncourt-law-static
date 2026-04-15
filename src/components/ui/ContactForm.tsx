@@ -33,11 +33,18 @@ export default function ContactForm() {
 
   async function onSubmit(data: ContactFormData) {
     setStatus("sending");
-    // Placeholder: In production, this would POST to an API route
-    await new Promise((resolve) => setTimeout(resolve, 1000));
-    console.log("Form submitted:", data);
-    setStatus("success");
-    reset();
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      if (!res.ok) throw new Error("Failed");
+      setStatus("success");
+      reset();
+    } catch {
+      setStatus("error");
+    }
   }
 
   const inputClasses =
