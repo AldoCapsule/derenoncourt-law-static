@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Mail } from "lucide-react";
 import ContactForm from "@/components/ui/ContactForm";
+import GoogleCalendarButton from "@/components/ui/GoogleCalendarButton";
 
 export default function ContactPage() {
   const t = useTranslations("Contact");
@@ -22,34 +23,18 @@ export default function ContactPage() {
               <h2 className="mb-6 font-serif text-xl">{t("cta")}</h2>
               <div className="space-y-4">
                 <div className="flex items-start gap-3">
-                  <Phone className="mt-0.5 h-5 w-5 text-gold" />
-                  <div>
-                    <p className="text-sm font-medium text-white/60">{t("info.phone")}</p>
-                    <p>(514) 000-0000</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
                   <Mail className="mt-0.5 h-5 w-5 text-gold" />
                   <div>
                     <p className="text-sm font-medium text-white/60">{t("info.email")}</p>
-                    <p>info@derenoncourt.law</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <MapPin className="mt-0.5 h-5 w-5 text-gold" />
-                  <div>
-                    <p className="text-sm font-medium text-white/60">{t("info.address")}</p>
-                    <p>Montréal, QC, Canada</p>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <Clock className="mt-0.5 h-5 w-5 text-gold" />
-                  <div>
-                    <p className="text-sm font-medium text-white/60">{t("info.hours")}</p>
-                    <p>{t("info.hoursValue")}</p>
+                    <p>contact@derelaw.com</p>
                   </div>
                 </div>
               </div>
+            </div>
+
+            <div className="rounded-xl border border-navy/10 bg-white p-6">
+              <h3 className="mb-4 font-serif text-lg text-navy">{t("cta")}</h3>
+              <GoogleCalendarButton />
             </div>
           </aside>
         </div>
