@@ -18,7 +18,7 @@ export default function MobileNav({ open, onClose, items }: MobileNavProps) {
   return (
     <div className="fixed inset-0 z-50 bg-navy/50 lg:hidden" onClick={onClose}>
       <div
-        className="absolute right-0 top-0 h-full w-72 bg-offwhite p-6 shadow-xl"
+        className="absolute right-0 top-0 h-full w-72 bg-white p-6 shadow-xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button onClick={onClose} className="mb-8 ml-auto block" aria-label="Close menu">
@@ -31,7 +31,7 @@ export default function MobileNav({ open, onClose, items }: MobileNavProps) {
               key={item.href}
               href={item.href as any}
               onClick={onClose}
-              className="text-lg font-medium text-charcoal transition-colors hover:text-navy"
+              className="border-b border-navy/10 pb-3 text-lg font-medium text-navy transition-colors hover:text-teal-dark"
             >
               {item.label}
             </Link>
