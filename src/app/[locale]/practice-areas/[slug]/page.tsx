@@ -1,4 +1,4 @@
-import { useTranslations } from "next-intl";
+import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { practiceAreas } from "@/data/practice-areas";
 import { Link } from "@/i18n/navigation";
@@ -11,8 +11,8 @@ interface Props {
 
 export default async function PracticeAreaDetailPage({ params }: Props) {
   const { slug } = await params;
-  const t = useTranslations("PracticeAreas");
-  const tCTA = useTranslations("CTA");
+  const t = await getTranslations("PracticeAreas");
+  const tCTA = await getTranslations("CTA");
 
   const area = practiceAreas.find((a) => a.slug === slug);
   if (!area) notFound();
