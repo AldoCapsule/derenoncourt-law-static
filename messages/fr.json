@@ -1,6 +1,6 @@
 {
   "Metadata": {
-    "title": "Derenoncourt Droit — Services juridiques accessibles",
+    "title": "Derenoncourt Droit S.R.L. — Services juridiques accessibles",
     "description": "Services juridiques bilingues à travers le Canada. Commerce international, PI et technologie, droit corporatif et services juridiques généraux. Consultation initiale gratuite."
   },
   "Nav": {
@@ -66,14 +66,14 @@
     "button": "Réserver votre consultation gratuite"
   },
   "About": {
-    "title": "À propos de Marie Goethie Derenoncourt",
-    "bio": "Marie Goethie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit, un cabinet juridique bilingue servant des clients dans toutes les provinces canadiennes, y compris le Québec. Avec une expertise en commerce international, propriété intellectuelle, droit technologique, affaires corporatives et services juridiques généraux, elle s'engage à rendre les conseils juridiques de qualité accessibles à tous.",
+    "title": "À propos de Marie Goëthie Derenoncourt",
+    "bio": "Marie Goëthie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit S.R.L., un cabinet juridique bilingue basé en Ontario servant des clients à travers le Canada. Avec une expertise en commerce international, propriété intellectuelle, droit technologique, affaires corporatives et services juridiques généraux, elle s'engage à rendre les conseils juridiques de qualité accessibles à tous.",
     "philosophy": "Notre philosophie",
     "philosophyText": "Nous croyons que l'accès à la justice ne devrait pas être un privilège. Les services juridiques doivent être transparents, abordables et offerts dans la langue avec laquelle vous êtes le plus à l'aise. C'est pourquoi nous offrons des consultations initiales gratuites et des forfaits à tarif fixe — pour que vous sachiez toujours à quoi vous attendre.",
     "jurisdictions": "Juridictions",
-    "jurisdictionsText": "Autorisée à exercer dans toutes les provinces canadiennes, y compris le système de droit civil du Québec. Nous servons nos clients en français et en anglais.",
+    "jurisdictionsText": "Basée en Ontario et autorisée à exercer à travers les provinces canadiennes. Nous servons nos clients en français et en anglais.",
     "growing": "Une équipe en croissance",
-    "growingText": "Derenoncourt Droit est en pleine croissance. Nous bâtissons une équipe de professionnels juridiques dévoués, engagés à offrir des services juridiques accessibles et transfrontaliers."
+    "growingText": "Derenoncourt Droit S.R.L. est en pleine croissance. Nous bâtissons une équipe de professionnels juridiques dévoués, engagés à offrir des services juridiques accessibles et transfrontaliers."
   },
   "Services": {
     "title": "Nos services",
@@ -137,27 +137,27 @@
     "privacyPolicy": "Politique de confidentialité",
     "termsOfService": "Conditions d'utilisation",
     "disclaimer": "Avis juridique",
-    "copyright": "© {year} Derenoncourt Droit. Tous droits réservés.",
-    "barNotice": "Marie Goethie Derenoncourt — Membre du Barreau du Québec",
+    "copyright": "© {year} Derenoncourt Droit S.R.L.. Tous droits réservés.",
+    "barNotice": "Marie Goëthie Derenoncourt — Membre du Barreau de l'Ontario",
     "disclaimerNotice": "Ce site Web est à titre informatif seulement et ne constitue pas un avis juridique. Aucune relation avocat-client n'est créée par la visite de ce site."
   },
   "Disclaimer": {
     "title": "Avis juridique",
     "noRelationship": "Aucune relation avocat-client",
-    "noRelationshipText": "Visiter ce site Web, envoyer une demande via le formulaire de contact ou communiquer avec Derenoncourt Droit par quelque moyen que ce soit ne crée pas de relation avocat-client. Une relation avocat-client n'est établie que par la signature d'une lettre de mandat.",
+    "noRelationshipText": "Visiter ce site Web, envoyer une demande via le formulaire de contact ou communiquer avec Derenoncourt Droit S.R.L. par quelque moyen que ce soit ne crée pas de relation avocat-client. Une relation avocat-client n'est établie que par la signature d'une lettre de mandat.",
     "results": "Aucune garantie de résultats",
     "resultsText": "Les résultats passés ne garantissent pas les résultats futurs. Chaque affaire juridique est unique et les résultats dépendent des faits et circonstances spécifiques de chaque cas.",
     "informational": "À titre informatif seulement",
     "informationalText": "Le contenu de ce site Web est fourni à des fins d'information générale uniquement et ne constitue pas un avis juridique. Vous devriez consulter un avocat qualifié pour obtenir des conseils adaptés à votre situation.",
     "jurisdiction": "Portée juridictionnelle",
-    "jurisdictionText": "Marie Goethie Derenoncourt est autorisée à exercer le droit dans toutes les provinces canadiennes, y compris le Québec. Les services juridiques hors de ces juridictions sont fournis en collaboration avec des avocats locaux autorisés.",
+    "jurisdictionText": "Marie Goëthie Derenoncourt est membre du Barreau de l'Ontario et autorisée à exercer le droit à travers les provinces canadiennes. Les services juridiques hors de ces juridictions sont fournis en collaboration avec des avocats locaux autorisés.",
     "pricing": "Avis concernant la tarification",
     "pricingText": "Les tarifs fixes s'appliquent aux services standards spécifiés uniquement. Les dossiers complexes peuvent nécessiter des devis personnalisés basés sur la portée et la complexité. Tous les honoraires seront clairement communiqués et convenus avant le début de tout travail."
   },
   "Privacy": {
     "title": "Politique de confidentialité",
     "lastUpdated": "Dernière mise à jour : {date}",
-    "intro": "Derenoncourt Droit (« nous ») s'engage à protéger votre vie privée. Cette politique de confidentialité décrit comment nous recueillons, utilisons et protégeons vos renseignements personnels.",
+    "intro": "Derenoncourt Droit S.R.L. (« nous ») s'engage à protéger votre vie privée. Cette politique de confidentialité décrit comment nous recueillons, utilisons et protégeons vos renseignements personnels.",
     "collection": "Renseignements recueillis",
     "collectionText": "Nous recueillons les renseignements que vous fournissez volontairement via notre formulaire de contact : votre nom, adresse courriel, numéro de téléphone et les détails de votre demande juridique. Nous recueillons également des données analytiques de base sur les visites du site Web à l'aide d'analyses respectueuses de la vie privée.",
     "use": "Utilisation de vos renseignements",
@@ -165,11 +165,11 @@
     "protection": "Protection des données",
     "protectionText": "Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos renseignements personnels. Cependant, aucune méthode de transmission électronique ou de stockage n'est sécuritaire à 100 %.",
     "rights": "Vos droits",
-    "rightsText": "En vertu de la LPRPDE (Canada) et de la Loi 25 du Québec, vous avez le droit d'accéder à vos renseignements personnels, de les corriger et d'en demander la suppression. Pour exercer ces droits, contactez notre responsable de la protection de la vie privée.",
+    "rightsText": "En vertu de la LPRPDE (Canada), vous avez le droit d'accéder à vos renseignements personnels, de les corriger et d'en demander la suppression. Pour exercer ces droits, contactez notre responsable de la protection de la vie privée.",
     "cookies": "Témoins (cookies)",
     "cookiesText": "Nous utilisons uniquement des témoins essentiels au fonctionnement du site Web. Les témoins analytiques nécessitent votre consentement explicite et peuvent être refusés sans affecter votre utilisation du site.",
     "officer": "Responsable de la protection de la vie privée",
-    "officerText": "Marie Goethie Derenoncourt agit comme responsable de la protection de la vie privée. Pour les demandes liées à la confidentialité, contactez-nous aux coordonnées fournies sur notre page Contact.",
+    "officerText": "Marie Goëthie Derenoncourt agit comme responsable de la protection de la vie privée. Pour les demandes liées à la confidentialité, contactez-nous aux coordonnées fournies sur notre page Contact.",
     "changes": "Modifications à cette politique",
     "changesText": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page avec une date de révision mise à jour."
   },
@@ -181,11 +181,11 @@
     "use": "Utilisation du site Web",
     "useText": "Ce site Web est fourni à des fins d'information uniquement. Le contenu ne constitue pas un avis juridique et ne devrait pas être considéré comme tel.",
     "ip": "Propriété intellectuelle",
-    "ipText": "Tout le contenu de ce site Web, y compris le texte, les graphiques, les logos et le design, est la propriété de Derenoncourt Droit et est protégé par les lois applicables en matière de propriété intellectuelle.",
+    "ipText": "Tout le contenu de ce site Web, y compris le texte, les graphiques, les logos et le design, est la propriété de Derenoncourt Droit S.R.L. et est protégé par les lois applicables en matière de propriété intellectuelle.",
     "limitation": "Limitation de responsabilité",
-    "limitationText": "Derenoncourt Droit ne sera pas responsable des dommages découlant de l'utilisation de ce site Web ou des informations qu'il contient.",
+    "limitationText": "Derenoncourt Droit S.R.L. ne sera pas responsable des dommages découlant de l'utilisation de ce site Web ou des informations qu'il contient.",
     "governing": "Droit applicable",
-    "governingText": "Ces conditions sont régies par les lois de la province de Québec et les lois fédérales du Canada qui s'y appliquent.",
+    "governingText": "Ces conditions sont régies par les lois de la province de l'Ontario et les lois fédérales du Canada qui s'y appliquent.",
     "changes": "Modifications aux conditions",
     "changesText": "Nous nous réservons le droit de modifier ces conditions à tout moment. Les modifications prennent effet immédiatement dès leur publication."
   }
