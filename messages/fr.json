@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Derenoncourt Droit S.R.L. — Services juridiques accessibles",
-    "description": "Services juridiques bilingues à travers le Canada. Commerce international, PI et technologie, droit corporatif et services juridiques généraux. Consultation initiale gratuite."
+    "description": "Services juridiques bilingues en Ontario. Commerce international, PI et technologie, droit corporatif et services juridiques généraux. Consultation initiale gratuite."
   },
   "Nav": {
     "home": "Accueil",
@@ -15,7 +15,7 @@
   },
   "Hero": {
     "title": "La justice accessible à tous",
-    "subtitle": "Conseils juridiques experts à des prix justes et transparents. Service bilingue dans toutes les provinces canadiennes.",
+    "subtitle": "Conseils juridiques experts à des prix justes et transparents. Service bilingue en Ontario.",
     "cta": "Réserver une consultation gratuite",
     "learnMore": "En savoir plus"
   },
@@ -131,11 +131,11 @@
   },
   "About": {
     "title": "À propos de Marie Goëthie Derenoncourt",
-    "bio": "Marie Goëthie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit S.R.L., un cabinet juridique bilingue basé en Ontario servant des clients à travers le Canada. Avec une expertise en commerce international, propriété intellectuelle, droit technologique, affaires corporatives et services juridiques généraux, elle s'engage à rendre les conseils juridiques de qualité accessibles à tous.",
+    "bio": "Marie Goëthie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit S.R.L., un cabinet juridique bilingue basé en Ontario. Avec une expertise en commerce international, propriété intellectuelle, droit technologique, affaires corporatives et services juridiques généraux, elle s'engage à rendre les conseils juridiques de qualité accessibles à tous.",
     "philosophy": "Notre philosophie",
     "philosophyText": "Nous croyons que l'accès à la justice ne devrait pas être un privilège. Les services juridiques doivent être transparents, abordables et offerts dans la langue avec laquelle vous êtes le plus à l'aise. C'est pourquoi nous offrons des consultations initiales gratuites et des forfaits à tarif fixe — pour que vous sachiez toujours à quoi vous attendre.",
     "jurisdictions": "Juridictions",
-    "jurisdictionsText": "Basée en Ontario et autorisée à exercer à travers les provinces canadiennes. Nous servons nos clients en français et en anglais.",
+    "jurisdictionsText": "Basée en Ontario et membre du Barreau de l'Ontario. Nous servons nos clients en français et en anglais.",
     "growing": "Une équipe en croissance",
     "growingText": "Derenoncourt Droit S.R.L. est en pleine croissance. Nous bâtissons une équipe de professionnels juridiques dévoués, engagés à offrir des services juridiques accessibles et transfrontaliers."
   },
@@ -194,7 +194,7 @@
     "cta": "Réserver votre consultation gratuite"
   },
   "Footer": {
-    "description": "Services juridiques bilingues dans toutes les provinces canadiennes. Accessibles, transparents et dévoués à vos droits.",
+    "description": "Services juridiques bilingues en Ontario. Accessibles, transparents et dévoués à vos droits.",
     "practiceAreas": "Domaines de pratique",
     "quickLinks": "Liens rapides",
     "legal": "Juridique",
@@ -214,7 +214,7 @@
     "informational": "À titre informatif seulement",
     "informationalText": "Le contenu de ce site Web est fourni à des fins d'information générale uniquement et ne constitue pas un avis juridique. Vous devriez consulter un avocat qualifié pour obtenir des conseils adaptés à votre situation.",
     "jurisdiction": "Portée juridictionnelle",
-    "jurisdictionText": "Marie Goëthie Derenoncourt est membre du Barreau de l'Ontario et autorisée à exercer le droit à travers les provinces canadiennes. Les services juridiques hors de ces juridictions sont fournis en collaboration avec des avocats locaux autorisés.",
+    "jurisdictionText": "Marie Goëthie Derenoncourt est membre du Barreau de l'Ontario.",
     "pricing": "Avis concernant la tarification",
     "pricingText": "Les tarifs fixes s'appliquent aux services standards spécifiés uniquement. Les dossiers complexes peuvent nécessiter des devis personnalisés basés sur la portée et la complexité. Tous les honoraires seront clairement communiqués et convenus avant le début de tout travail."
   },

@@ -46,8 +46,7 @@ export default function AboutPage() {
                 <Award className="mb-3 h-8 w-8 text-gold" />
                 <h3 className="font-serif text-lg">{t("jurisdictions")}</h3>
                 <ul className="mt-3 space-y-1 text-sm text-white/80">
-                  <li>Ontario (Home Base)</li>
-                  <li>All Canadian Provinces</li>
+                  <li>Ontario</li>
                   <li>Law Society of Ontario</li>
                 </ul>
               </div>

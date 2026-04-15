@@ -1,7 +1,7 @@
 {
   "Metadata": {
     "title": "Derenoncourt Law LLP — Accessible Legal Services",
-    "description": "Bilingual legal services across Canada. International trade, IP & tech, corporate law, and general legal services. Free initial consultation."
+    "description": "Bilingual legal services in Ontario. International trade, IP & tech, corporate law, and general legal services. Free initial consultation."
   },
   "Nav": {
     "home": "Home",
@@ -15,7 +15,7 @@
   },
   "Hero": {
     "title": "Justice Accessible to All",
-    "subtitle": "Expert legal counsel at fair, transparent prices. Bilingual service across all Canadian provinces.",
+    "subtitle": "Expert legal counsel at fair, transparent prices. Bilingual service in Ontario.",
     "cta": "Book a Free Consultation",
     "learnMore": "Learn More"
   },
@@ -131,11 +131,11 @@
   },
   "About": {
     "title": "About Marie Goëthie Derenoncourt",
-    "bio": "Marie Goëthie Derenoncourt is the founding lawyer of Derenoncourt Law LLP, a bilingual legal practice based in Ontario serving clients across Canada. With expertise spanning international trade, intellectual property, technology law, corporate matters, and general legal services, she is committed to making quality legal counsel accessible to everyone.",
+    "bio": "Marie Goëthie Derenoncourt is the founding lawyer of Derenoncourt Law LLP, a bilingual legal practice based in Ontario. With expertise spanning international trade, intellectual property, technology law, corporate matters, and general legal services, she is committed to making quality legal counsel accessible to everyone.",
     "philosophy": "Our Philosophy",
     "philosophyText": "We believe that access to justice should not be a privilege. Legal services should be transparent, affordable, and delivered in the language you are most comfortable with. That is why we offer free initial consultations and flat-fee packages — so you always know what to expect.",
     "jurisdictions": "Jurisdictions",
-    "jurisdictionsText": "Based in Ontario and licensed to practice across Canadian provinces. We serve clients in both English and French.",
+    "jurisdictionsText": "Based in Ontario and member of the Law Society of Ontario. We serve clients in both English and French.",
     "growing": "A Growing Team",
     "growingText": "Derenoncourt Law LLP is growing. We are building a team of dedicated legal professionals committed to accessible, cross-border legal services."
   },
@@ -194,7 +194,7 @@
     "cta": "Book Your Free Consultation"
   },
   "Footer": {
-    "description": "Bilingual legal services across all Canadian provinces. Accessible, transparent, and dedicated to your rights.",
+    "description": "Bilingual legal services in Ontario. Accessible, transparent, and dedicated to your rights.",
     "practiceAreas": "Practice Areas",
     "quickLinks": "Quick Links",
     "legal": "Legal",
@@ -214,7 +214,7 @@
     "informational": "Informational Purposes Only",
     "informationalText": "The content on this website is provided for general informational purposes only and does not constitute legal advice. You should consult with a qualified lawyer for advice specific to your situation.",
     "jurisdiction": "Jurisdictional Scope",
-    "jurisdictionText": "Marie Goëthie Derenoncourt is a member of the Law Society of Ontario and licensed to practice law across Canadian provinces. Legal services outside these jurisdictions are provided in collaboration with licensed local counsel.",
+    "jurisdictionText": "Marie Goëthie Derenoncourt is a member of the Law Society of Ontario.",
     "pricing": "Pricing Disclaimer",
     "pricingText": "Flat-fee pricing applies to specified standard services only. Complex matters may require custom quotes based on scope and complexity. All fees will be clearly communicated and agreed upon before any work begins."
   },
