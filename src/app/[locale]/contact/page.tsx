@@ -30,11 +30,9 @@ export default function ContactPage() {
                   </div>
                 </div>
               </div>
-            </div>
-
-            <div className="rounded-xl border border-navy/10 bg-white p-6">
-              <h3 className="mb-4 font-serif text-lg text-navy">{t("cta")}</h3>
-              <GoogleCalendarButton />
+              <div className="mt-6">
+                <GoogleCalendarButton />
+              </div>
             </div>
           </aside>
         </div>
