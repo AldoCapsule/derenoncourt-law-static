@@ -29,19 +29,83 @@
     "subtitle": "Des services juridiques complets adaptés à vos besoins",
     "internationalTrade": {
       "title": "Commerce international",
-      "description": "Transactions transfrontalières, conformité commerciale, réglementation import/export et droit douanier."
+      "description": "Transactions transfrontalières, conformité commerciale, réglementation import/export et droit douanier.",
+      "intro": "Dans une économie mondiale de plus en plus connectée, les entreprises ont besoin de conseils juridiques qui transcendent les frontières. Nous aidons les entreprises canadiennes à naviguer dans le paysage complexe du droit commercial international — de la conformité réglementaire au règlement des différends.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Conformité import/export et réglementation douanière (ASFC, ACIA)",
+          "Accords commerciaux et contrats transfrontaliers (ACEUM, AECG)",
+          "Procédures antidumping et droits compensateurs",
+          "Contrôles à l'exportation, sanctions et marchandises réglementées",
+          "Arbitrage commercial international",
+          "Examen des investissements étrangers (Loi sur Investissement Canada)"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous combinons une perspective pratique et orientée affaires avec une connaissance approfondie des cadres commerciaux canadiens et internationaux. Que vous soyez une petite entreprise effectuant sa première exportation ou une société établie faisant face à un audit douanier, nous fournissons des conseils clairs et concrets qui protègent vos intérêts tout en assurant la circulation de vos marchandises."
+      }
     },
     "ipTech": {
       "title": "PI et droit technologique",
-      "description": "Réglementation de l'IA, contrats SaaS, brevets, marques, protection des données et contrats technologiques."
+      "description": "Réglementation de l'IA, contrats SaaS, brevets, marques, protection des données et contrats technologiques.",
+      "intro": "La technologie évolue rapidement — votre stratégie juridique doit suivre le rythme. Nous conseillons les startups, les entreprises technologiques et les innovateurs sur la protection de leur propriété intellectuelle et la navigation dans l'environnement réglementaire en constante évolution autour de l'IA, des données et des services numériques.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Enregistrement et application des brevets, marques de commerce et droits d'auteur",
+          "Gouvernance de l'IA, conformité et cadres d'utilisation responsable",
+          "Contrats SaaS, licences logicielles et contrats infonuagiques",
+          "Conformité en matière de protection des données (LPRPDE, lois provinciales)",
+          "Transfert de technologie et licences de PI",
+          "Questions juridiques liées aux logiciels libres"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous parlons à la fois le langage juridique et technique. Nos conseils sont fondés sur une compréhension du fonctionnement réel de la technologie, afin que nous puissions élaborer des contrats et des stratégies pratiques — et pas seulement juridiquement solides. De la stratégie PI en phase initiale aux négociations de licences complexes, nous vous aidons à bâtir et protéger votre avantage concurrentiel."
+      }
     },
     "corporateBusiness": {
       "title": "Droit corporatif et des affaires",
-      "description": "Constitution en société, conventions d'actionnaires, fusions et acquisitions, et contrats commerciaux."
+      "description": "Constitution en société, conventions d'actionnaires, fusions et acquisitions, et contrats commerciaux.",
+      "intro": "De la constitution initiale aux transactions de croissance, nous fournissons l'infrastructure juridique corporative dont les entreprises ont besoin pour opérer en toute confiance. Nos forfaits à tarif fixe rendent les services juridiques essentiels accessibles aux entreprises de toutes tailles.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Constitution fédérale et provinciale et structuration d'entreprise",
+          "Conventions d'actionnaires et ententes de partenariat",
+          "Fusions, acquisitions et cessions",
+          "Contrats commerciaux et ententes avec les fournisseurs",
+          "Gouvernance d'entreprise et conformité",
+          "Planification de la relève d'entreprise"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous croyons que des fondations juridiques solides ne devraient pas être un luxe réservé aux grandes entreprises. Notre modèle de tarification transparent — incluant des forfaits à tarif fixe pour les affaires corporatives courantes — signifie que vous obtenez un soutien juridique professionnel sans factures surprises. Nous nous concentrons sur des solutions pratiques et orientées affaires qui vous aident à croître."
+      }
     },
     "generalLegal": {
       "title": "Services juridiques généraux",
-      "description": "Droit criminel, transactions immobilières, testaments et successions, et conseils juridiques généraux."
+      "description": "Droit criminel, transactions immobilières, testaments et successions, et conseils juridiques généraux.",
+      "intro": "Les besoins juridiques de la vie ne rentrent pas toujours dans une spécialité. Que vous achetiez votre première maison, planifiiez votre succession ou fassiez face à une accusation criminelle, nous offrons une représentation juridique compétente et bienveillante dans un large éventail de domaines.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Défense criminelle et infractions réglementaires",
+          "Transactions immobilières résidentielles et commerciales",
+          "Testaments, successions et procurations",
+          "Droit de la famille",
+          "Petites créances et litiges civils",
+          "Conseils juridiques généraux et services consultatifs"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous traitons chaque dossier avec le même niveau de soin et d'attention, quelle que soit sa taille ou sa complexité. Notre service bilingue vous permet de communiquer confortablement en français ou en anglais, et notre tarification accessible signifie que l'aide juridique de qualité est à votre portée. Lorsque votre dossier nécessite une expertise spécialisée au-delà de notre portée, nous vous mettons en contact avec des collègues de confiance dans notre réseau professionnel."
+      }
     },
     "learnMore": "En savoir plus"
   },

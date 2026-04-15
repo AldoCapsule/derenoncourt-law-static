@@ -29,19 +29,83 @@
     "subtitle": "Comprehensive legal services tailored to your needs",
     "internationalTrade": {
       "title": "International Trade",
-      "description": "Cross-border transactions, trade compliance, import/export regulations, and customs law."
+      "description": "Cross-border transactions, trade compliance, import/export regulations, and customs law.",
+      "intro": "In an increasingly connected global economy, businesses need legal guidance that bridges borders. We help Canadian companies navigate the complex landscape of international trade law — from regulatory compliance to dispute resolution.",
+      "services": {
+        "heading": "What We Cover",
+        "items": [
+          "Import/export compliance and customs regulations (CBSA, CFIA)",
+          "Trade agreements and cross-border contracts (CUSMA/USMCA, CETA)",
+          "Anti-dumping and countervailing duty proceedings",
+          "Export controls, sanctions, and restricted goods",
+          "International commercial arbitration",
+          "Foreign investment review (Investment Canada Act)"
+        ]
+      },
+      "approach": {
+        "heading": "Our Approach",
+        "text": "We combine a practical, business-first perspective with deep knowledge of Canadian and international trade frameworks. Whether you are a small business making your first export or an established company facing a customs audit, we provide clear, actionable advice that protects your interests while keeping your goods moving."
+      }
     },
     "ipTech": {
       "title": "IP & Tech Law",
-      "description": "AI regulation, SaaS agreements, patents, trademarks, data privacy, and technology contracts."
+      "description": "AI regulation, SaaS agreements, patents, trademarks, data privacy, and technology contracts.",
+      "intro": "Technology evolves fast — your legal strategy should keep pace. We advise startups, tech companies, and innovators on protecting their intellectual property and navigating the rapidly changing regulatory environment around AI, data, and digital services.",
+      "services": {
+        "heading": "What We Cover",
+        "items": [
+          "Patent, trademark, and copyright registration and enforcement",
+          "AI governance, compliance, and responsible use frameworks",
+          "SaaS agreements, software licensing, and cloud contracts",
+          "Data privacy compliance (PIPEDA, provincial privacy laws)",
+          "Technology transfer and IP licensing",
+          "Open-source software legal issues"
+        ]
+      },
+      "approach": {
+        "heading": "Our Approach",
+        "text": "We speak both legal and technical. Our advice is grounded in understanding how technology actually works, so we can craft contracts and strategies that are practical — not just legally sound. From early-stage IP strategy to complex licensing negotiations, we help you build and protect your competitive advantage."
+      }
     },
     "corporateBusiness": {
       "title": "Corporate & Business",
-      "description": "Incorporation, shareholder agreements, mergers & acquisitions, and commercial contracts."
+      "description": "Incorporation, shareholder agreements, mergers & acquisitions, and commercial contracts.",
+      "intro": "From day-one incorporation to growth-stage transactions, we provide the corporate legal infrastructure that businesses need to operate confidently. Our flat-fee packages make essential legal services accessible to businesses of all sizes.",
+      "services": {
+        "heading": "What We Cover",
+        "items": [
+          "Federal and provincial incorporation and business structuring",
+          "Shareholder agreements and partnership arrangements",
+          "Mergers, acquisitions, and divestitures",
+          "Commercial contracts and vendor agreements",
+          "Corporate governance and compliance",
+          "Business succession planning"
+        ]
+      },
+      "approach": {
+        "heading": "Our Approach",
+        "text": "We believe that solid legal foundations should not be a luxury reserved for large corporations. Our transparent pricing model — including flat-fee packages for common corporate matters — means you get professional legal support without surprise bills. We focus on practical, business-oriented solutions that help you grow."
+      }
     },
     "generalLegal": {
       "title": "General Legal Services",
-      "description": "Criminal defense, real estate transactions, wills & estates, and general counsel."
+      "description": "Criminal defense, real estate transactions, wills & estates, and general counsel.",
+      "intro": "Life's legal needs don't always fit neatly into a specialty. Whether you're buying your first home, planning your estate, or facing a criminal charge, we provide competent, compassionate legal representation across a broad range of practice areas.",
+      "services": {
+        "heading": "What We Cover",
+        "items": [
+          "Criminal defense and regulatory offenses",
+          "Residential and commercial real estate transactions",
+          "Wills, estates, and powers of attorney",
+          "Family law matters",
+          "Small claims and civil litigation",
+          "General legal counsel and advisory services"
+        ]
+      },
+      "approach": {
+        "heading": "Our Approach",
+        "text": "We treat every client's matter with the same level of care and attention, regardless of its size or complexity. Our bilingual service ensures you can communicate comfortably in English or French, and our accessible pricing means quality legal help is within reach. When your matter requires specialized expertise beyond our scope, we connect you with trusted colleagues in our professional network."
+      }
     },
     "learnMore": "Learn More"
   },
