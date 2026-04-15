@@ -3,6 +3,8 @@
 import { Link } from "@/i18n/navigation";
 import { useTranslations } from "next-intl";
 import { X } from "lucide-react";
+import { useEffect } from "react";
+import { createPortal } from "react-dom";
 
 interface MobileNavProps {
   open: boolean;
@@ -13,10 +15,21 @@ interface MobileNavProps {
 export default function MobileNav({ open, onClose, items }: MobileNavProps) {
   const t = useTranslations("Nav");
 
+  useEffect(() => {
+    if (open) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "";
+    }
+    return () => {
+      document.body.style.overflow = "";
+    };
+  }, [open]);
+
   if (!open) return null;
 
-  return (
-    <div className="fixed inset-0 z-[100] flex flex-col bg-navy lg:hidden">
+  return createPortal(
+    <div className="fixed inset-0 z-[9999] flex flex-col bg-navy lg:hidden">
       <div className="flex items-center justify-between px-6 py-5">
         <span className="font-serif text-xl text-white">
           Derenoncourt <span className="text-gold">Law</span>
@@ -45,6 +58,7 @@ export default function MobileNav({ open, onClose, items }: MobileNavProps) {
           {t("freeConsultation")}
         </Link>
       </nav>
-    </div>
+    </div>,
+    document.body
   );
 }
