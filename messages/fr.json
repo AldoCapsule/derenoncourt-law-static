@@ -237,6 +237,11 @@
     "changes": "Modifications à cette politique",
     "changesText": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page avec une date de révision mise à jour."
   },
+  "Resources": {
+    "title": "Actualités juridiques et ressources",
+    "subtitle": "Restez informé des derniers développements juridiques pertinents au droit canadien.",
+    "noArticles": "Aucun article disponible pour le moment. Veuillez revenir plus tard."
+  },
   "Terms": {
     "title": "Conditions d'utilisation",
     "lastUpdated": "Dernière mise à jour : {date}",

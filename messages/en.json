@@ -237,6 +237,11 @@
     "changes": "Changes to This Policy",
     "changesText": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date."
   },
+  "Resources": {
+    "title": "Legal News & Resources",
+    "subtitle": "Stay informed with the latest legal developments relevant to Canadian law.",
+    "noArticles": "No articles available at the moment. Please check back later."
+  },
   "Terms": {
     "title": "Terms of Service",
     "lastUpdated": "Last updated: {date}",
