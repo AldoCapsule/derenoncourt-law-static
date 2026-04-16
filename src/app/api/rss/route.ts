@@ -92,7 +92,7 @@ export async function GET() {
     return db - da;
   });
 
-  const items = recent.slice(0, 30);
+  const items = recent.slice(0, 10);
 
   cache = { items, timestamp: Date.now() };
 
