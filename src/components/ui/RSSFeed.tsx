@@ -62,33 +62,30 @@ export default function RSSFeed() {
   }
 
   return (
-    <div className="space-y-4">
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((item, i) => (
         <a
           key={i}
           href={item.link}
           target="_blank"
           rel="noopener noreferrer"
-          className="group block rounded-xl border border-navy/10 bg-white p-5 transition-shadow hover:shadow-md"
+          className="group flex flex-col justify-between rounded-xl border border-navy/10 bg-white p-5 transition-shadow hover:shadow-md"
         >
-          <div className="flex items-start justify-between gap-3">
-            <div className="min-w-0 flex-1">
-              <h3 className="font-medium text-navy group-hover:text-teal-dark">
-                {item.title}
-              </h3>
-              {item.snippet && (
-                <p className="mt-1.5 text-sm leading-relaxed text-charcoal/60">
-                  {item.snippet}...
-                </p>
-              )}
-              <div className="mt-2 flex flex-wrap items-center gap-3 text-xs text-charcoal/50">
-                <span className="rounded bg-navy/5 px-2 py-0.5 font-medium">
-                  {item.source}
-                </span>
-                {item.pubDate && <span>{formatDate(item.pubDate)}</span>}
-              </div>
-            </div>
-            <ExternalLink className="mt-1 h-4 w-4 shrink-0 text-charcoal/30 group-hover:text-teal" />
+          <div>
+            <h3 className="line-clamp-3 font-medium text-navy group-hover:text-teal-dark">
+              {item.title}
+            </h3>
+            {item.snippet && (
+              <p className="mt-2 line-clamp-3 text-sm leading-relaxed text-charcoal/60">
+                {item.snippet}
+              </p>
+            )}
+          </div>
+          <div className="mt-3 flex items-center justify-between text-xs text-charcoal/50">
+            <span className="rounded bg-navy/5 px-2 py-0.5 font-medium">
+              {item.source}
+            </span>
+            {item.pubDate && <span>{formatDate(item.pubDate)}</span>}
           </div>
         </a>
       ))}
