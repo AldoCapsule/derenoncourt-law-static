@@ -78,13 +78,21 @@ export async function GET() {
     }
   }
 
-  allItems.sort((a, b) => {
-    const da = a.pubDate ? new Date(a.pubDate).getTime() : 0;
-    const db = b.pubDate ? new Date(b.pubDate).getTime() : 0;
+  const twoMonthsAgo = Date.now() - 1000 * 60 * 60 * 24 * 60;
+
+  const recent = allItems.filter((item) => {
+    if (!item.pubDate) return false;
+    const d = new Date(item.pubDate).getTime();
+    return d > twoMonthsAgo;
+  });
+
+  recent.sort((a, b) => {
+    const da = new Date(a.pubDate).getTime();
+    const db = new Date(b.pubDate).getTime();
     return db - da;
   });
 
-  const items = allItems.slice(0, 30);
+  const items = recent.slice(0, 30);
 
   cache = { items, timestamp: Date.now() };
 
