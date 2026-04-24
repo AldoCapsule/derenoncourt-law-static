@@ -1,164 +1,258 @@
 {
   "Metadata": {
-    "title": "Derenoncourt Law LLP — Accessible Legal Services",
-    "description": "Bilingual legal services in Ontario. International trade, IP & tech, corporate law, and general legal services. Free initial consultation."
+    "title": "Derenoncourt Law LLP — Privacy, Tech & Immigration Counsel",
+    "description": "Specialized counsel in Privacy & Data Compliance, Cross-Border Tech, and Francophone Business Immigration. Licensed in Ontario."
   },
   "Nav": {
-    "home": "Home",
-    "about": "About",
-    "practiceAreas": "Practice Areas",
-    "services": "Services",
-    "testimonials": "Testimonials",
-    "resources": "Resources",
+    "expertise": "Expertise",
+    "team": "Team",
+    "insights": "Insights",
     "contact": "Contact",
+    "scheduleConsultation": "Schedule a Consultation",
     "freeConsultation": "Free Consultation"
   },
   "Hero": {
-    "title": "Justice Accessible to All",
-    "subtitle": "Expert legal counsel at fair, transparent prices. Bilingual service in Ontario.",
-    "cta": "Book a Free Consultation",
-    "learnMore": "Learn More"
+    "title": "Navigating Complexity Across Borders",
+    "subtitle": "Specialized counsel in Privacy, Tech, and Immigration for a connected world. Expert legal guidance for clients with cross-border needs.",
+    "cta": "Schedule a Consultation",
+    "learnMore": "Explore Our Expertise"
+  },
+  "Authority": {
+    "cipp": "CIPP Certified",
+    "ontario": "Licensed in Ontario"
+  },
+  "Pillars": {
+    "privacy": {
+      "title": "Privacy & Data Compliance",
+      "description": "Law 25, PIPEDA compliance, AI governance frameworks for the modern enterprise.",
+      "link": "Learn More"
+    },
+    "tech": {
+      "title": "Cross-Border Tech & Commercial",
+      "description": "SaaS contracts, CUSMA negotiations, and international transactions.",
+      "link": "Learn More"
+    },
+    "immigration": {
+      "title": "Francophone Business Immigration",
+      "description": "Corporate mobility, Express Entry, and Francophone community pathways.",
+      "link": "Learn More"
+    }
+  },
+  "WhyUs": {
+    "title": "Why Derenoncourt Law",
+    "description": "We combine deep privacy expertise with cross-border commercial acumen and bilingual fluency to deliver counsel that truly understands the complexity of modern business.",
+    "ontario": {
+      "title": "Ontario-Licensed Counsel",
+      "description": "Regulated by the Law Society of Ontario. Accountable, insured, and held to the highest professional standards."
+    },
+    "cipp": {
+      "title": "CIPP Privacy Expertise",
+      "description": "Certified by the International Association of Privacy Professionals. Deep command of global data protection frameworks."
+    },
+    "bilingual": {
+      "title": "Fully Bilingual Practice",
+      "description": "Fluent in English and French. Serve clients across linguistic boundaries without friction."
+    },
+    "crossBorder": {
+      "title": "Cross-Border Capability",
+      "description": "Experienced in navigating multi-jurisdictional legal landscapes for clients with international operations."
+    }
+  },
+  "Insights": {
+    "title": "Recent Insights",
+    "viewAll": "View All",
+    "articles": [
+      {
+        "category": "PRIVACY",
+        "title": "Preparing for Quebec's Law 25: A Practical Guide",
+        "excerpt": "Understanding the new obligations and preparing your organization for enhanced data protection requirements under Quebec's privacy legislation."
+      },
+      {
+        "category": "TECH",
+        "title": "SaaS Contracts & Cross-Border Data Flows",
+        "excerpt": "Key considerations when negotiating SaaS agreements that involve personal data transfers across Canadian and international borders."
+      },
+      {
+        "category": "IMMIGRATION",
+        "title": "Francophone Express Entry Pathways",
+        "excerpt": "How French-speaking professionals and entrepreneurs can leverage Francophone immigration streams for Canadian permanent residence."
+      }
+    ]
+  },
+  "Footer": {
+    "disclaimer": "Legal Disclaimer",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "rights": "All rights reserved.",
+    "description": "Specialized counsel in Privacy, Tech, and Immigration. Licensed in Ontario.",
+    "barNotice": "Goethie Derenoncourt is licensed by the Law Society of Ontario."
+  },
+  "PracticeAreas": {
+    "title": "Our Expertise",
+    "subtitle": "Specialized legal counsel across privacy, technology, and immigration law for clients operating across borders.",
+    "learnMore": "Learn More",
+    "privacy": {
+      "title": "Privacy & Data Compliance",
+      "subtitle": "Comprehensive data protection counsel for the digital age",
+      "howWeHelp": "How We Help",
+      "services": [
+        "Law 25 compliance (Québec)",
+        "PIPEDA compliance (Canada)",
+        "AI governance & risk frameworks",
+        "Privacy impact assessments",
+        "Data breach response & reporting",
+        "Cross-border data transfer agreements"
+      ],
+      "whyDerenoncourt": "Why Derenoncourt Law",
+      "cipp": "CIPP certification provides unmatched expertise in global privacy frameworks",
+      "bilingual": "Bilingual counsel fluent in French and English",
+      "ontarioLicensed": "Licensed in Ontario with deep cross-border experience"
+    }
+  },
+  "Team": {
+    "goethie": {
+      "name": "Goethie Derenoncourt",
+      "title": "Principal Attorney",
+      "bio": "Goethie Derenoncourt is a privacy and technology lawyer specializing in cross-border data compliance and international commercial transactions. Holding a CIPP certification from the International Association of Privacy Professionals, Goethie brings a unique blend of technical fluency and legal rigour to every engagement.",
+      "admissions": {
+        "current": "Law Society of Ontario"
+      },
+      "certifications": "CIPP — Certified Information Privacy Professional",
+      "education": "J.D., University of Ottawa | B.A. Honours, Université de Montréal"
+    }
+  },
+  "TeamPage": {
+    "subtitle": "THE TEAM",
+    "credentials": "Credentials",
+    "barAdmissions": "Bar Admissions",
+    "education": "Education",
+    "certifications": "Certifications",
+    "narrative": "With a practice rooted in privacy law, technology transactions, and cross-border commercial work, Goethie serves corporate clients, tech founders, and growing businesses navigating complex regulatory landscapes. Her CIPP certification and bilingual fluency allow her to bridge the gap between legal compliance and business strategy — in both English and French.",
+    "ctaTitle": "Work with counsel who understands your cross-border needs",
+    "ctaSubtitle": "Schedule a consultation to discuss your legal requirements.",
+    "ctaButton": "Schedule a Consultation"
+  },
+  "ExpertisePrivacy": {
+    "heroTitle": "Privacy & Data Compliance",
+    "heroSubtitle": "Navigate the evolving landscape of data protection with counsel who holds CIPP certification and deep expertise in Canadian and international privacy frameworks.",
+    "howWeHelp": "How We Help",
+    "services": {
+      "law25": {
+        "title": "Law 25 Compliance",
+        "description": "Full compliance programs for Quebec's privacy legislation — policies, governance frameworks, and privacy impact assessments."
+      },
+      "pipeda": {
+        "title": "PIPEDA Compliance",
+        "description": "Ensuring your organization meets federal privacy obligations for commercial activities across Canada."
+      },
+      "aiGovernance": {
+        "title": "AI Governance",
+        "description": "Responsible AI frameworks, algorithmic impact assessments, and compliance with emerging AI regulations."
+      },
+      "privacyImpact": {
+        "title": "Privacy Impact Assessments",
+        "description": "Thorough PIAs that identify risks early and demonstrate accountability to regulators."
+      },
+      "dataBreach": {
+        "title": "Data Breach Response",
+        "description": "Incident response planning, breach notification procedures, and regulatory reporting obligations."
+      },
+      "crossBorder": {
+        "title": "Cross-Border Data Transfers",
+        "description": "Structuring lawful international data flows with appropriate contractual and technical safeguards."
+      }
+    },
+    "whyTitle": "Why Derenoncourt Law",
+    "whyItems": {
+      "cipp": "CIPP-certified counsel with deep expertise in global privacy frameworks",
+      "bilingual": "Bilingual practice — serve clients in English and French",
+      "ontario": "Licensed in Ontario with cross-border commercial experience"
+    },
+    "ctaTitle": "Ready to discuss your privacy compliance needs?",
+    "ctaSubtitle": "Schedule a consultation to discuss how we can help protect your organization's data.",
+    "ctaButton": "Schedule a Consultation"
+  },
+  "Notary": {
+    "heroTitle": "Ontario Notary & Commissioning Services",
+    "heroSubtitle": "Fast, professional notarization and commissioning of documents. Available in English and French.",
+    "servicesTitle": "Our Notary Services",
+    "services": {
+      "notarization": {
+        "title": "Notarization of Documents",
+        "description": "Certified true copies, notarized declarations, and document authentication for domestic and international use."
+      },
+      "commissioning": {
+        "title": "Commissioning of Oaths & Affidavits",
+        "description": "Statutory declarations, affidavits, and sworn statements for court, immigration, and business purposes."
+      },
+      "certified": {
+        "title": "Certified True Copies",
+        "description": "Official certification of document copies for government, corporate, and personal use."
+      },
+      "international": {
+        "title": "International Documents",
+        "description": "Document preparation and notarization for use in foreign jurisdictions, including apostille guidance."
+      }
+    },
+    "bookTitle": "Book Your Appointment",
+    "bookSubtitle": "Schedule your notary appointment online. Most appointments take 15–30 minutes.",
+    "bookButton": "Book via Calendly",
+    "payTitle": "Pay for Services",
+    "paySubtitle": "Secure online payment for your notary services.",
+    "payButton": "Pay Now",
+    "contactNote": "Questions? Contact us at info@derelaw.com"
   },
   "ValueBar": {
     "rates": "Accessible Rates",
     "bilingual": "Bilingual Service",
     "crossBorder": "Cross-Border Expertise"
   },
-  "PracticeAreas": {
-    "title": "Practice Areas",
-    "subtitle": "Comprehensive legal services tailored to your needs",
-    "internationalTrade": {
-      "title": "International Trade",
-      "description": "Cross-border transactions, trade compliance, import/export regulations, and customs law.",
-      "intro": "In an increasingly connected global economy, businesses need legal guidance that bridges borders. We help Canadian companies navigate the complex landscape of international trade law — from regulatory compliance to dispute resolution.",
-      "services": {
-        "heading": "What We Cover",
-        "items": [
-          "Import/export compliance and customs regulations (CBSA, CFIA)",
-          "Trade agreements and cross-border contracts (CUSMA/USMCA, CETA)",
-          "Anti-dumping and countervailing duty proceedings",
-          "Export controls, sanctions, and restricted goods",
-          "International commercial arbitration",
-          "Foreign investment review (Investment Canada Act)"
-        ]
-      },
-      "approach": {
-        "heading": "Our Approach",
-        "text": "We combine a practical, business-first perspective with deep knowledge of Canadian and international trade frameworks. Whether you are a small business making your first export or an established company facing a customs audit, we provide clear, actionable advice that protects your interests while keeping your goods moving."
-      }
-    },
-    "ipTech": {
-      "title": "IP & Tech Law",
-      "description": "AI regulation, SaaS agreements, patents, trademarks, data privacy, and technology contracts.",
-      "intro": "Technology evolves fast — your legal strategy should keep pace. We advise startups, tech companies, and innovators on protecting their intellectual property and navigating the rapidly changing regulatory environment around AI, data, and digital services.",
-      "services": {
-        "heading": "What We Cover",
-        "items": [
-          "Patent, trademark, and copyright registration and enforcement",
-          "AI governance, compliance, and responsible use frameworks",
-          "SaaS agreements, software licensing, and cloud contracts",
-          "Data privacy compliance (PIPEDA, provincial privacy laws)",
-          "Technology transfer and IP licensing",
-          "Open-source software legal issues"
-        ]
-      },
-      "approach": {
-        "heading": "Our Approach",
-        "text": "We speak both legal and technical. Our advice is grounded in understanding how technology actually works, so we can craft contracts and strategies that are practical — not just legally sound. From early-stage IP strategy to complex licensing negotiations, we help you build and protect your competitive advantage."
-      }
-    },
-    "corporateBusiness": {
-      "title": "Corporate & Business",
-      "description": "Incorporation, shareholder agreements, mergers & acquisitions, and commercial contracts.",
-      "intro": "From day-one incorporation to growth-stage transactions, we provide the corporate legal infrastructure that businesses need to operate confidently. Our flat-fee packages make essential legal services accessible to businesses of all sizes.",
-      "services": {
-        "heading": "What We Cover",
-        "items": [
-          "Federal and provincial incorporation and business structuring",
-          "Shareholder agreements and partnership arrangements",
-          "Mergers, acquisitions, and divestitures",
-          "Commercial contracts and vendor agreements",
-          "Corporate governance and compliance",
-          "Business succession planning"
-        ]
-      },
-      "approach": {
-        "heading": "Our Approach",
-        "text": "We believe that solid legal foundations should not be a luxury reserved for large corporations. Our transparent pricing model — including flat-fee packages for common corporate matters — means you get professional legal support without surprise bills. We focus on practical, business-oriented solutions that help you grow."
-      }
-    },
-    "generalLegal": {
-      "title": "General Legal Services",
-      "description": "Criminal defense, real estate transactions, wills & estates, and general counsel.",
-      "intro": "Life's legal needs don't always fit neatly into a specialty. Whether you're buying your first home, planning your estate, or facing a criminal charge, we provide competent, compassionate legal representation across a broad range of practice areas.",
-      "services": {
-        "heading": "What We Cover",
-        "items": [
-          "Criminal defense and regulatory offenses",
-          "Residential and commercial real estate transactions",
-          "Wills, estates, and powers of attorney",
-          "Family law matters",
-          "Small claims and civil litigation",
-          "General legal counsel and advisory services"
-        ]
-      },
-      "approach": {
-        "heading": "Our Approach",
-        "text": "We treat every client's matter with the same level of care and attention, regardless of its size or complexity. Our bilingual service ensures you can communicate comfortably in English or French, and our accessible pricing means quality legal help is within reach. When your matter requires specialized expertise beyond our scope, we connect you with trusted colleagues in our professional network."
-      }
-    },
-    "learnMore": "Learn More"
-  },
   "Pricing": {
-    "title": "Transparent, Accessible Pricing",
+    "title": "Transparent & Accessible Pricing",
     "subtitle": "We believe everyone deserves quality legal representation",
     "freeConsultation": "Free Initial Consultation",
-    "freeConsultationDesc": "Discuss your legal needs with no obligation or cost.",
+    "freeConsultationDesc": "Discuss your legal needs with no obligation.",
     "flatFee": "Flat-Fee Packages",
-    "flatFeeDesc": "Know your costs upfront. No surprises, no hidden fees.",
+    "flatFeeDesc": "Know your costs upfront.",
     "competitive": "Competitive Hourly Rates",
-    "competitiveDesc": "When flat fees don't apply, our rates remain well below market average.",
+    "competitiveDesc": "Our rates remain well below market average.",
     "viewServices": "View All Services"
   },
-  "Testimonials": {
-    "title": "What Our Clients Say",
-    "subtitle": "Trust built through results"
-  },
   "CTA": {
-    "title": "Ready to Discuss Your Legal Needs?",
-    "subtitle": "Book a free consultation today. No obligation, no cost.",
-    "button": "Book Your Free Consultation"
+    "title": "Ready to discuss your legal needs?",
+    "subtitle": "Schedule a consultation. No obligation.",
+    "button": "Schedule a Consultation"
   },
   "About": {
-    "title": "About Marie Goëthie Derenoncourt",
-    "bio": "Marie Goëthie Derenoncourt is the founding lawyer of Derenoncourt Law LLP, a bilingual legal practice based in Ontario. With expertise spanning international trade, intellectual property, technology law, corporate matters, and general legal services, she is committed to making quality legal counsel accessible to everyone.",
+    "title": "About Goethie Derenoncourt",
+    "bio": "Goethie Derenoncourt is the founding attorney of Derenoncourt Law LLP, specializing in privacy, technology, and cross-border transactions.",
     "philosophy": "Our Philosophy",
-    "philosophyText": "We believe that access to justice should not be a privilege. Legal services should be transparent, affordable, and delivered in the language you are most comfortable with. That is why we offer free initial consultations and flat-fee packages — so you always know what to expect.",
+    "philosophyText": "We believe access to justice should not be a privilege.",
     "jurisdictions": "Jurisdictions",
-    "jurisdictionsText": "Based in Ontario and member of the Law Society of Ontario. We serve clients in both English and French.",
+    "jurisdictionsText": "Licensed by the Law Society of Ontario. Serving clients in English and French.",
     "growing": "A Growing Team",
-    "growingText": "Derenoncourt Law LLP is growing. We are building a team of dedicated legal professionals committed to accessible, cross-border legal services."
+    "growingText": "Derenoncourt Law LLP is building a team of dedicated legal professionals."
   },
   "Services": {
     "title": "Our Services",
     "subtitle": "Clear pricing. No surprises.",
     "freeConsultation": "Free Initial Consultation",
-    "freeConsultationDesc": "A no-obligation meeting to understand your legal needs and how we can help.",
+    "freeConsultationDesc": "A no-obligation meeting to understand your legal needs.",
     "flatFeeTitle": "Flat-Fee Packages",
     "hourlyTitle": "Competitive Hourly Rates",
-    "hourlyDesc": "For complex matters that require ongoing attention, we offer hourly rates well below the market average. You will always receive a clear estimate before we begin.",
+    "hourlyDesc": "For complex matters, our rates remain well below market average.",
     "packages": {
       "incorporation": {
-        "title": "Business Incorporation",
+        "title": "Incorporation",
         "description": "Federal or provincial incorporation, articles, initial resolutions, and minute book setup."
       },
       "contractReview": {
         "title": "Contract Review",
-        "description": "Thorough review and markup of commercial contracts, NDAs, and service agreements."
+        "description": "Thorough review and annotation of commercial contracts and agreements."
       },
       "trademark": {
         "title": "Trademark Filing",
-        "description": "Canadian trademark search, application preparation, and filing with CIPO."
+        "description": "Canadian trademark search, application preparation, and CIPO filing."
       },
       "realEstate": {
         "title": "Real Estate Closing",
@@ -170,92 +264,84 @@
   },
   "Contact": {
     "title": "Contact Us",
-    "subtitle": "We would love to hear from you",
+    "subtitle": "We'd love to hear from you",
     "form": {
       "name": "Full Name",
       "email": "Email Address",
       "phone": "Phone Number",
       "practiceArea": "Practice Area",
-      "selectArea": "Select a practice area",
+      "selectArea": "Select an area",
       "language": "Preferred Language",
       "message": "Message",
       "submit": "Send Message",
       "sending": "Sending...",
-      "success": "Message sent successfully! We will be in touch shortly.",
+      "success": "Message sent successfully! We'll be in touch shortly.",
       "error": "Something went wrong. Please try again or call us directly."
     },
     "info": {
       "phone": "Phone",
       "email": "Email",
       "address": "Address",
-      "hours": "Business Hours",
+      "hours": "Office Hours",
       "hoursValue": "Monday – Friday, 9:00 AM – 5:00 PM ET"
     },
-    "cta": "Book Your Free Consultation"
+    "cta": "Schedule a Consultation"
   },
-  "Footer": {
-    "description": "Bilingual legal services in Ontario. Accessible, transparent, and dedicated to your rights.",
-    "practiceAreas": "Practice Areas",
-    "quickLinks": "Quick Links",
-    "legal": "Legal",
-    "privacyPolicy": "Privacy Policy",
-    "termsOfService": "Terms of Service",
-    "disclaimer": "Disclaimer",
-    "copyright": "© {year} Derenoncourt Law LLP. All rights reserved.",
-    "barNotice": "Marie Goëthie Derenoncourt — Member of the Law Society of Ontario",
-    "disclaimerNotice": "This website is for informational purposes only and does not constitute legal advice. No attorney-client relationship is formed by visiting this site."
+  "Testimonials": {
+    "title": "What Our Clients Say",
+    "subtitle": "Trust built through results"
   },
   "Disclaimer": {
     "title": "Legal Disclaimer",
-    "noRelationship": "No Attorney-Client Relationship",
-    "noRelationshipText": "Visiting this website, sending an inquiry through the contact form, or communicating with Derenoncourt Law LLP through any medium does not create a lawyer-client relationship. A lawyer-client relationship is only established through a signed engagement letter.",
+    "noRelationship": "No Solicitor-Client Relationship",
+    "noRelationshipText": "Visiting this website does not create a solicitor-client relationship.",
     "results": "No Guarantee of Results",
-    "resultsText": "Past results do not guarantee future outcomes. Every legal matter is unique, and results depend on the specific facts and circumstances of each case.",
-    "informational": "Informational Purposes Only",
-    "informationalText": "The content on this website is provided for general informational purposes only and does not constitute legal advice. You should consult with a qualified lawyer for advice specific to your situation.",
+    "resultsText": "Past results do not guarantee future outcomes.",
+    "informational": "For Informational Purposes Only",
+    "informationalText": "Content on this website is for general information only.",
     "jurisdiction": "Jurisdictional Scope",
-    "jurisdictionText": "Marie Goëthie Derenoncourt is a member of the Law Society of Ontario.",
+    "jurisdictionText": "Goethie Derenoncourt is licensed by the Law Society of Ontario.",
     "pricing": "Pricing Disclaimer",
-    "pricingText": "Flat-fee pricing applies to specified standard services only. Complex matters may require custom quotes based on scope and complexity. All fees will be clearly communicated and agreed upon before any work begins."
+    "pricingText": "Flat fees apply to standard services only. Complex matters may require custom quotes."
   },
   "Privacy": {
     "title": "Privacy Policy",
     "lastUpdated": "Last updated: {date}",
-    "intro": "Derenoncourt Law LLP (\"we\", \"us\", or \"our\") is committed to protecting your privacy. This Privacy Policy describes how we collect, use, and protect your personal information.",
+    "intro": "Derenoncourt Law LLP is committed to protecting your privacy.",
     "collection": "Information We Collect",
-    "collectionText": "We collect information you voluntarily provide through our contact form: your name, email address, phone number, and the details of your legal inquiry. We also collect basic analytics data about website visits using privacy-friendly analytics.",
+    "collectionText": "We collect information you voluntarily provide via our contact form.",
     "use": "How We Use Your Information",
-    "useText": "We use your information to respond to your inquiries, schedule consultations, and provide legal services. We do not sell, rent, or share your personal information with third parties except as required by law.",
+    "useText": "We use your information to respond to inquiries and provide legal services.",
     "protection": "Data Protection",
-    "protectionText": "We implement appropriate security measures to protect your personal information. However, no method of electronic transmission or storage is 100% secure.",
+    "protectionText": "We implement appropriate security measures to protect your personal information.",
     "rights": "Your Rights",
-    "rightsText": "Under PIPEDA (Canada), you have the right to access, correct, and request deletion of your personal information. To exercise these rights, contact our Privacy Officer.",
+    "rightsText": "Under PIPEDA, you have the right to access, correct, and request deletion of your personal information.",
     "cookies": "Cookies",
-    "cookiesText": "We use only essential cookies for website functionality. Analytics cookies require your explicit consent and can be declined without affecting your use of the website.",
+    "cookiesText": "We use only essential cookies for website functionality.",
     "officer": "Privacy Officer",
-    "officerText": "Marie Goëthie Derenoncourt serves as our Privacy Officer. For privacy-related inquiries, contact us at the information provided on our Contact page.",
+    "officerText": "Goethie Derenoncourt serves as the Privacy Officer.",
     "changes": "Changes to This Policy",
-    "changesText": "We may update this Privacy Policy from time to time. Changes will be posted on this page with an updated revision date."
+    "changesText": "We may update this privacy policy from time to time."
   },
   "Resources": {
     "title": "Legal News & Resources",
-    "subtitle": "Stay informed with the latest legal developments relevant to Canadian law.",
-    "noArticles": "No articles available at the moment. Please check back later."
+    "subtitle": "Stay informed on the latest legal developments relevant to Canadian law.",
+    "noArticles": "No articles available at this time. Please check back later."
   },
   "Terms": {
     "title": "Terms of Service",
     "lastUpdated": "Last updated: {date}",
     "acceptance": "Acceptance of Terms",
-    "acceptanceText": "By accessing and using this website, you accept and agree to be bound by these Terms of Service.",
-    "use": "Use of Website",
-    "useText": "This website is provided for informational purposes only. The content does not constitute legal advice and should not be relied upon as such.",
+    "acceptanceText": "By accessing this website, you agree to be bound by these terms.",
+    "use": "Website Use",
+    "useText": "This website is provided for informational purposes only.",
     "ip": "Intellectual Property",
-    "ipText": "All content on this website, including text, graphics, logos, and design, is the property of Derenoncourt Law LLP and is protected by applicable intellectual property laws.",
+    "ipText": "All content is the property of Derenoncourt Law LLP.",
     "limitation": "Limitation of Liability",
-    "limitationText": "Derenoncourt Law LLP shall not be liable for any damages arising from the use of this website or the information contained herein.",
+    "limitationText": "Derenoncourt Law LLP shall not be liable for damages arising from use of this website.",
     "governing": "Governing Law",
-    "governingText": "These Terms are governed by the laws of the Province of Ontario and the federal laws of Canada applicable therein.",
+    "governingText": "These terms are governed by the laws of the Province of Ontario.",
     "changes": "Changes to Terms",
-    "changesText": "We reserve the right to modify these Terms at any time. Changes take effect immediately upon posting."
+    "changesText": "We reserve the right to modify these terms at any time."
   }
 }

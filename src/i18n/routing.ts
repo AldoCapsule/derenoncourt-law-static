@@ -14,9 +14,17 @@ export const routing = defineRouting({
       en: "/practice-areas",
       fr: "/domaines-de-pratique",
     },
-    "/practice-areas/[slug]": {
-      en: "/practice-areas/[slug]",
-      fr: "/domaines-de-pratique/[slug]",
+    "/practice-areas/privacy-data-compliance": {
+      en: "/practice-areas/privacy-data-compliance",
+      fr: "/domaines-de-pratique/confidentialite-protection-donnees",
+    },
+    "/practice-areas/cross-border-tech": {
+      en: "/practice-areas/cross-border-tech",
+      fr: "/domaines-de-pratique/technologie-transfrontaliere",
+    },
+    "/practice-areas/immigration": {
+      en: "/practice-areas/immigration",
+      fr: "/domaines-de-pratique/immigration",
     },
     "/services": {
       en: "/services",
@@ -49,6 +57,18 @@ export const routing = defineRouting({
     "/disclaimer": {
       en: "/disclaimer",
       fr: "/avis-juridique",
+    },
+    "/team": {
+      en: "/team",
+      fr: "/equipe",
+    },
+    "/expertise/privacy-data": {
+      en: "/expertise/privacy-data",
+      fr: "/expertise/confidentialite-donnees",
+    },
+    "/notary": {
+      en: "/notary",
+      fr: "/notaire",
     },
   },
 });

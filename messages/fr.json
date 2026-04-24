@@ -1,168 +1,355 @@
 {
   "Metadata": {
-    "title": "Derenoncourt Droit S.R.L. — Services juridiques accessibles",
-    "description": "Services juridiques bilingues en Ontario. Commerce international, PI et technologie, droit corporatif et services juridiques généraux. Consultation initiale gratuite."
+    "title": "Derenoncourt Droit S.R.L. — Vie privée, tech et immigration",
+    "description": "Conseils spécialisés en conformité des données, technologie transfrontalière et immigration francophone. Membre du Barreau de l'Ontario."
   },
   "Nav": {
     "home": "Accueil",
     "about": "À propos",
+    "expertise": "Expertise",
+    "team": "Équipe",
     "practiceAreas": "Domaines de pratique",
     "services": "Services",
     "testimonials": "Témoignages",
     "resources": "Ressources",
+    "insights": "Perspectives",
     "contact": "Contact",
-    "freeConsultation": "Consultation gratuite"
+    "freeConsultation": "Consultation gratuite",
+    "scheduleConsultation": "Prendre rendez-vous"
   },
   "Hero": {
-    "title": "La justice accessible à tous",
-    "subtitle": "Conseils juridiques experts à des prix justes et transparents. Service bilingue en Ontario.",
-    "cta": "Réserver une consultation gratuite",
-    "learnMore": "En savoir plus"
+    "title": "Naviguer la complexité au-delà des frontières",
+    "subtitle": "Conseils spécialisés en vie privée, technologie et immigration pour un monde connecté. Expertise juridique pour les clients ayant des besoins transfrontaliers.",
+    "cta": "Prendre rendez-vous",
+    "learnMore": "Découvrir notre expertise"
+  },
+  "Authority": {
+    "cipp": "Certifié CIPP",
+    "ontario": "Membre du Barreau de l'Ontario"
+  },
+  "Pillars": {
+    "privacy": {
+      "title": "Vie privée et conformité des données",
+      "description": "Loi 25, conformité LPRPDE, cadres de gouvernance de l'IA pour l'entreprise moderne.",
+      "link": "En savoir plus"
+    },
+    "tech": {
+      "title": "Technologie transfrontalière et commercial",
+      "description": "Contrats SaaS, négociations ACEUM et transactions internationales.",
+      "link": "En savoir plus"
+    },
+    "immigration": {
+      "title": "Immigration francophone d'affaires",
+      "description": "Mobilité d'entreprise, Entrée express et parcours de la communauté francophone.",
+      "link": "En savoir plus"
+    }
+  },
+  "WhyUs": {
+    "title": "Pourquoi Derenoncourt Droit",
+    "description": "Nous combinons une expertise approfondie en vie privée avec un sens commercial transfrontalier et une parfaite maîtrise du bilinguisme pour offrir des conseils qui comprennent véritablement la complexité des affaires modernes.",
+    "ontario": {
+      "title": "Membre du Barreau de l'Ontario",
+      "description": "Réglementé par le Barreau de l'Ontario. Responsable, assuré et tenu aux plus hauts standards professionnels."
+    },
+    "cipp": {
+      "title": "Expertise CIPP en vie privée",
+      "description": "Certifié par l'International Association of Privacy Professionals. Maîtrise approfondie des cadres mondiaux de protection des données."
+    },
+    "bilingual": {
+      "title": "Cabinet entièrement bilingue",
+      "description": "Maîtrise de l'anglais et du français. Service aux clients sans barrière linguistique."
+    },
+    "crossBorder": {
+      "title": "Capacité transfrontalière",
+      "description": "Expérience dans la navigation des paysages juridiques multi-juridictionnels pour les clients ayant des opérations internationales."
+    }
+  },
+  "Insights": {
+    "title": "Perspectives récentes",
+    "viewAll": "Voir tout",
+    "articles": [
+      {
+        "category": "VIE PRIVÉE",
+        "title": "Se préparer à la Loi 25 du Québec : Guide pratique",
+        "excerpt": "Comprendre les nouvelles obligations et préparer votre organisation aux exigences renforcées de protection des données sous la législation québécoise."
+      },
+      {
+        "category": "TECH",
+        "title": "Contrats SaaS et flux de données transfrontaliers",
+        "excerpt": "Considérations clés lors de la négociation d'accords SaaS impliquant des transferts de données personnelles à travers les frontières canadiennes et internationales."
+      },
+      {
+        "category": "IMMIGRATION",
+        "title": "Parcours Entrée express francophone",
+        "excerpt": "Comment les professionnels et entrepreneurs francophones peuvent tirer parti des volets d'immigration francophone pour la résidence permanente canadienne."
+      }
+    ]
+  },
+  "Footer": {
+    "description": "Conseils spécialisés en vie privée, technologie et immigration. Membre du Barreau de l'Ontario.",
+    "practiceAreas": "Domaines de pratique",
+    "quickLinks": "Liens rapides",
+    "legal": "Juridique",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfService": "Conditions d'utilisation",
+    "disclaimer": "Avis juridique",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "copyright": "© {year} Derenoncourt Droit S.R.L. Tous droits réservés.",
+    "rights": "Tous droits réservés.",
+    "barNotice": "Goethie Derenoncourt est membre du Barreau de l'Ontario.",
+    "disclaimerNotice": "Ce site Web est à titre informatif seulement et ne constitue pas un avis juridique."
+  },
+  "PracticeAreas": {
+    "title": "Notre expertise",
+    "subtitle": "Conseils juridiques spécialisés en vie privée, technologie et immigration pour les clients opérant au-delà des frontières.",
+    "learnMore": "En savoir plus",
+    "privacy": {
+      "title": "Vie privée et conformité des données",
+      "subtitle": "Conseils complets en protection des données pour l'ère numérique",
+      "howWeHelp": "Comment nous aidons",
+      "services": [
+        "Conformité à la Loi 25 (Québec)",
+        "Conformité LPRPDE (Canada)",
+        "Gouvernance de l'IA et cadres de risque",
+        "Évaluations d'impact sur la vie privée",
+        "Réponse aux atteintes et signalement",
+        "Accords de transfert de données transfrontaliers"
+      ],
+      "whyDerenoncourt": "Pourquoi Derenoncourt Droit",
+      "cipp": "La certification CIPP offre une expertise inégalée en cadres mondiaux de vie privée",
+      "bilingual": "Conseils bilingues maîtrisant le français et l'anglais",
+      "ontarioLicensed": "Membre du Barreau de l'Ontario avec expérience transfrontalière approfondie"
+    },
+    "internationalTrade": {
+      "title": "Commerce international",
+      "description": "Transactions transfrontalières, conformité commerciale, réglementation import/export et droit douanier.",
+      "intro": "Dans une économie mondiale de plus en plus connectée, les entreprises ont besoin de conseils juridiques qui transcendent les frontières.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Conformité import/export et réglementation douanière",
+          "Accords commerciaux et contrats transfrontaliers",
+          "Procédures antidumping et droits compensateurs",
+          "Contrôles à l'exportation et sanctions",
+          "Arbitrage commercial international",
+          "Examen des investissements étrangers"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous combinons une perspective pratique avec une connaissance approfondie des cadres commerciaux canadiens et internationaux."
+      }
+    },
+    "ipTech": {
+      "title": "PI et droit technologique",
+      "description": "Réglementation de l'IA, contrats SaaS, brevets, marques, protection des données.",
+      "intro": "La technologie évolue rapidement — votre stratégie juridique doit suivre le rythme.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Brevets, marques de commerce et droits d'auteur",
+          "Gouvernance de l'IA et conformité",
+          "Contrats SaaS et licences logicielles",
+          "Conformité en matière de protection des données",
+          "Transfert de technologie et licences",
+          "Logiciels libres"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous parlons à la fois le langage juridique et technique."
+      }
+    },
+    "corporateBusiness": {
+      "title": "Droit corporatif et des affaires",
+      "description": "Constitution en société, conventions d'actionnaires, fusions et acquisitions.",
+      "intro": "De la constitution initiale aux transactions de croissance.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Constitution et structuration d'entreprise",
+          "Conventions d'actionnaires",
+          "Fusions, acquisitions et cessions",
+          "Contrats commerciaux",
+          "Gouvernance d'entreprise",
+          "Planification de la relève"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous croyons que des fondations juridiques solides ne devraient pas être un luxe."
+      }
+    },
+    "generalLegal": {
+      "title": "Services juridiques généraux",
+      "description": "Droit criminel, transactions immobilières, testaments et successions.",
+      "intro": "Les besoins juridiques de la vie ne rentrent pas toujours dans une spécialité.",
+      "services": {
+        "heading": "Nos domaines d'intervention",
+        "items": [
+          "Défense criminelle",
+          "Transactions immobilières",
+          "Testaments et successions",
+          "Droit de la famille",
+          "Petites créances",
+          "Conseils juridiques généraux"
+        ]
+      },
+      "approach": {
+        "heading": "Notre approche",
+        "text": "Nous traitons chaque dossier avec le même niveau de soin."
+      }
+    }
+  },
+  "Team": {
+    "goethie": {
+      "name": "Goethie Derenoncourt",
+      "title": "Avocate principale",
+      "bio": "Goethie Derenoncourt est une avocate spécialisée en vie privée et en technologie, axée sur la conformité transfrontalière des données et les transactions commerciales internationales. Titulaire de la certification CIPP de l'International Association of Privacy Professionals, Goethie apporte un mélange unique de maîtrise technique et de rigueur juridique à chaque mandat.",
+      "admissions": {
+        "current": "Barreau de l'Ontario"
+      },
+      "certifications": "CIPP — Certified Information Privacy Professional",
+      "education": "J.D., Université d'Ottawa | B.A. Honours, Université de Montréal"
+    }
+  },
+  "TeamPage": {
+    "subtitle": "L'ÉQUIPE",
+    "credentials": "Accréditations",
+    "barAdmissions": "Admissions au barreau",
+    "education": "Formation",
+    "certifications": "Certifications",
+    "narrative": "Avec une pratique ancrée dans le droit de la vie privée, les transactions technologiques et le droit commercial transfrontalier, Goethie dessert des clients corporatifs, des fondateurs tech et des entreprises en croissance naviguant des paysages réglementaires complexes. Sa certification CIPP et sa maîtrise du bilinguisme lui permettent de faire le pont entre la conformité juridique et la stratégie d'affaires — en anglais comme en français.",
+    "ctaTitle": "Travaillez avec une avocate qui comprend vos besoins transfrontaliers",
+    "ctaSubtitle": "Prenez rendez-vous pour discuter de vos besoins juridiques.",
+    "ctaButton": "Prendre rendez-vous"
+  },
+  "ExpertisePrivacy": {
+    "heroTitle": "Vie privée et conformité des données",
+    "heroSubtitle": "Naviguez le paysage évolutif de la protection des données avec une avocate certifiée CIPP possédant une expertise approfondie des cadres de vie privée canadiens et internationaux.",
+    "howWeHelp": "Comment nous aidons",
+    "services": {
+      "law25": {
+        "title": "Conformité Loi 25",
+        "description": "Programmes de conformité complets pour la législation québécoise sur la vie privée — politiques, cadres de gouvernance et évaluations d'impact."
+      },
+      "pipeda": {
+        "title": "Conformité LPRPDE",
+        "description": "Assurer que votre organisation respecte les obligations fédérales en matière de vie privée pour les activités commerciales au Canada."
+      },
+      "aiGovernance": {
+        "title": "Gouvernance de l'IA",
+        "description": "Cadres d'IA responsable, évaluations d'impact algorithmique et conformité aux réglementations émergentes."
+      },
+      "privacyImpact": {
+        "title": "Évaluations d'impact sur la vie privée",
+        "description": "Des ÉIVP approfondies qui identifient les risques tôt et démontrent la responsabilité aux régulateurs."
+      },
+      "dataBreach": {
+        "title": "Réponse aux atteintes",
+        "description": "Planification de la réponse aux incidents, procédures de notification et obligations de signalement réglementaire."
+      },
+      "crossBorder": {
+        "title": "Transferts de données transfrontaliers",
+        "description": "Structuration de flux de données internationaux licites avec des garanties contractuelles et techniques appropriées."
+      }
+    },
+    "whyTitle": "Pourquoi Derenoncourt Droit",
+    "whyItems": {
+      "cipp": "Avocate certifiée CIPP avec expertise approfondie en cadres mondiaux de vie privée",
+      "bilingual": "Cabinet bilingue — service en anglais et en français",
+      "ontario": "Membre du Barreau de l'Ontario avec expérience commerciale transfrontalière"
+    },
+    "ctaTitle": "Prêt à discuter de vos besoins en conformité?",
+    "ctaSubtitle": "Prenez rendez-vous pour discuter de la protection des données de votre organisation.",
+    "ctaButton": "Prendre rendez-vous"
+  },
+  "Notary": {
+    "heroTitle": "Services de notaire et commissaire en Ontario",
+    "heroSubtitle": "Notarisation et commissionnement de documents rapides et professionnels. Disponible en anglais et en français.",
+    "servicesTitle": "Nos services de notaire",
+    "services": {
+      "notarization": {
+        "title": "Notarisation de documents",
+        "description": "Copies certifiées conformes, déclarations notariées et authentification de documents pour usage national et international."
+      },
+      "commissioning": {
+        "title": "Commissionnement de serments et affidavits",
+        "description": "Déclarations solennelles, affidavits et déclarations sous serment pour les tribunaux, l'immigration et les affaires."
+      },
+      "certified": {
+        "title": "Copies certifiées conformes",
+        "description": "Certification officielle de copies de documents pour usage gouvernemental, corporatif et personnel."
+      },
+      "international": {
+        "title": "Documents internationaux",
+        "description": "Préparation et notarisation de documents pour utilisation dans des juridictions étrangères, y compris conseils sur l'apostille."
+      }
+    },
+    "bookTitle": "Prenez rendez-vous",
+    "bookSubtitle": "Planifiez votre rendez-vous de notaire en ligne. La plupart des rendez-vous prennent 15 à 30 minutes.",
+    "bookButton": "Réserver via Calendly",
+    "payTitle": "Payer pour les services",
+    "paySubtitle": "Paiement en ligne sécurisé pour vos services de notaire.",
+    "payButton": "Payer maintenant",
+    "contactNote": "Questions? Contactez-nous à info@derelaw.com"
+  },
+  "Pricing": {
+    "title": "Tarification transparente et accessible",
+    "subtitle": "Nous croyons que tous méritent une représentation juridique de qualité",
+    "freeConsultation": "Consultation initiale gratuite",
+    "freeConsultationDesc": "Discutez de vos besoins juridiques sans obligation.",
+    "flatFee": "Forfaits à tarif fixe",
+    "flatFeeDesc": "Connaissez vos coûts à l'avance.",
+    "competitive": "Tarifs horaires compétitifs",
+    "competitiveDesc": "Nos tarifs restent bien en dessous de la moyenne du marché.",
+    "viewServices": "Voir tous les services"
+  },
+  "CTA": {
+    "title": "Prêt à discuter de vos besoins juridiques?",
+    "subtitle": "Prenez rendez-vous pour une consultation. Sans obligation.",
+    "button": "Prendre rendez-vous"
+  },
+  "About": {
+    "title": "À propos de Goethie Derenoncourt",
+    "bio": "Goethie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit S.R.L., spécialisée en vie privée, technologie et transactions transfrontalières.",
+    "philosophy": "Notre philosophie",
+    "philosophyText": "Nous croyons que l'accès à la justice ne devrait pas être un privilège.",
+    "jurisdictions": "Juridictions",
+    "jurisdictionsText": "Membre du Barreau de l'Ontario. Service en français et en anglais.",
+    "growing": "Une équipe en croissance",
+    "growingText": "Derenoncourt Droit S.R.L. bâtit une équipe de professionnels dévoués."
   },
   "ValueBar": {
     "rates": "Tarifs accessibles",
     "bilingual": "Service bilingue",
     "crossBorder": "Expertise transfrontalière"
   },
-  "PracticeAreas": {
-    "title": "Domaines de pratique",
-    "subtitle": "Des services juridiques complets adaptés à vos besoins",
-    "internationalTrade": {
-      "title": "Commerce international",
-      "description": "Transactions transfrontalières, conformité commerciale, réglementation import/export et droit douanier.",
-      "intro": "Dans une économie mondiale de plus en plus connectée, les entreprises ont besoin de conseils juridiques qui transcendent les frontières. Nous aidons les entreprises canadiennes à naviguer dans le paysage complexe du droit commercial international — de la conformité réglementaire au règlement des différends.",
-      "services": {
-        "heading": "Nos domaines d'intervention",
-        "items": [
-          "Conformité import/export et réglementation douanière (ASFC, ACIA)",
-          "Accords commerciaux et contrats transfrontaliers (ACEUM, AECG)",
-          "Procédures antidumping et droits compensateurs",
-          "Contrôles à l'exportation, sanctions et marchandises réglementées",
-          "Arbitrage commercial international",
-          "Examen des investissements étrangers (Loi sur Investissement Canada)"
-        ]
-      },
-      "approach": {
-        "heading": "Notre approche",
-        "text": "Nous combinons une perspective pratique et orientée affaires avec une connaissance approfondie des cadres commerciaux canadiens et internationaux. Que vous soyez une petite entreprise effectuant sa première exportation ou une société établie faisant face à un audit douanier, nous fournissons des conseils clairs et concrets qui protègent vos intérêts tout en assurant la circulation de vos marchandises."
-      }
-    },
-    "ipTech": {
-      "title": "PI et droit technologique",
-      "description": "Réglementation de l'IA, contrats SaaS, brevets, marques, protection des données et contrats technologiques.",
-      "intro": "La technologie évolue rapidement — votre stratégie juridique doit suivre le rythme. Nous conseillons les startups, les entreprises technologiques et les innovateurs sur la protection de leur propriété intellectuelle et la navigation dans l'environnement réglementaire en constante évolution autour de l'IA, des données et des services numériques.",
-      "services": {
-        "heading": "Nos domaines d'intervention",
-        "items": [
-          "Enregistrement et application des brevets, marques de commerce et droits d'auteur",
-          "Gouvernance de l'IA, conformité et cadres d'utilisation responsable",
-          "Contrats SaaS, licences logicielles et contrats infonuagiques",
-          "Conformité en matière de protection des données (LPRPDE, lois provinciales)",
-          "Transfert de technologie et licences de PI",
-          "Questions juridiques liées aux logiciels libres"
-        ]
-      },
-      "approach": {
-        "heading": "Notre approche",
-        "text": "Nous parlons à la fois le langage juridique et technique. Nos conseils sont fondés sur une compréhension du fonctionnement réel de la technologie, afin que nous puissions élaborer des contrats et des stratégies pratiques — et pas seulement juridiquement solides. De la stratégie PI en phase initiale aux négociations de licences complexes, nous vous aidons à bâtir et protéger votre avantage concurrentiel."
-      }
-    },
-    "corporateBusiness": {
-      "title": "Droit corporatif et des affaires",
-      "description": "Constitution en société, conventions d'actionnaires, fusions et acquisitions, et contrats commerciaux.",
-      "intro": "De la constitution initiale aux transactions de croissance, nous fournissons l'infrastructure juridique corporative dont les entreprises ont besoin pour opérer en toute confiance. Nos forfaits à tarif fixe rendent les services juridiques essentiels accessibles aux entreprises de toutes tailles.",
-      "services": {
-        "heading": "Nos domaines d'intervention",
-        "items": [
-          "Constitution fédérale et provinciale et structuration d'entreprise",
-          "Conventions d'actionnaires et ententes de partenariat",
-          "Fusions, acquisitions et cessions",
-          "Contrats commerciaux et ententes avec les fournisseurs",
-          "Gouvernance d'entreprise et conformité",
-          "Planification de la relève d'entreprise"
-        ]
-      },
-      "approach": {
-        "heading": "Notre approche",
-        "text": "Nous croyons que des fondations juridiques solides ne devraient pas être un luxe réservé aux grandes entreprises. Notre modèle de tarification transparent — incluant des forfaits à tarif fixe pour les affaires corporatives courantes — signifie que vous obtenez un soutien juridique professionnel sans factures surprises. Nous nous concentrons sur des solutions pratiques et orientées affaires qui vous aident à croître."
-      }
-    },
-    "generalLegal": {
-      "title": "Services juridiques généraux",
-      "description": "Droit criminel, transactions immobilières, testaments et successions, et conseils juridiques généraux.",
-      "intro": "Les besoins juridiques de la vie ne rentrent pas toujours dans une spécialité. Que vous achetiez votre première maison, planifiiez votre succession ou fassiez face à une accusation criminelle, nous offrons une représentation juridique compétente et bienveillante dans un large éventail de domaines.",
-      "services": {
-        "heading": "Nos domaines d'intervention",
-        "items": [
-          "Défense criminelle et infractions réglementaires",
-          "Transactions immobilières résidentielles et commerciales",
-          "Testaments, successions et procurations",
-          "Droit de la famille",
-          "Petites créances et litiges civils",
-          "Conseils juridiques généraux et services consultatifs"
-        ]
-      },
-      "approach": {
-        "heading": "Notre approche",
-        "text": "Nous traitons chaque dossier avec le même niveau de soin et d'attention, quelle que soit sa taille ou sa complexité. Notre service bilingue vous permet de communiquer confortablement en français ou en anglais, et notre tarification accessible signifie que l'aide juridique de qualité est à votre portée. Lorsque votre dossier nécessite une expertise spécialisée au-delà de notre portée, nous vous mettons en contact avec des collègues de confiance dans notre réseau professionnel."
-      }
-    },
-    "learnMore": "En savoir plus"
-  },
-  "Pricing": {
-    "title": "Tarification transparente et accessible",
-    "subtitle": "Nous croyons que tous méritent une représentation juridique de qualité",
-    "freeConsultation": "Consultation initiale gratuite",
-    "freeConsultationDesc": "Discutez de vos besoins juridiques sans obligation ni frais.",
-    "flatFee": "Forfaits à tarif fixe",
-    "flatFeeDesc": "Connaissez vos coûts à l'avance. Pas de surprises, pas de frais cachés.",
-    "competitive": "Tarifs horaires compétitifs",
-    "competitiveDesc": "Lorsque les forfaits ne s'appliquent pas, nos tarifs restent bien en dessous de la moyenne du marché.",
-    "viewServices": "Voir tous les services"
-  },
-  "Testimonials": {
-    "title": "Ce que disent nos clients",
-    "subtitle": "La confiance bâtie par les résultats"
-  },
-  "CTA": {
-    "title": "Prêt à discuter de vos besoins juridiques?",
-    "subtitle": "Réservez une consultation gratuite aujourd'hui. Sans obligation, sans frais.",
-    "button": "Réserver votre consultation gratuite"
-  },
-  "About": {
-    "title": "À propos de Marie Goëthie Derenoncourt",
-    "bio": "Marie Goëthie Derenoncourt est l'avocate fondatrice de Derenoncourt Droit S.R.L., un cabinet juridique bilingue basé en Ontario. Avec une expertise en commerce international, propriété intellectuelle, droit technologique, affaires corporatives et services juridiques généraux, elle s'engage à rendre les conseils juridiques de qualité accessibles à tous.",
-    "philosophy": "Notre philosophie",
-    "philosophyText": "Nous croyons que l'accès à la justice ne devrait pas être un privilège. Les services juridiques doivent être transparents, abordables et offerts dans la langue avec laquelle vous êtes le plus à l'aise. C'est pourquoi nous offrons des consultations initiales gratuites et des forfaits à tarif fixe — pour que vous sachiez toujours à quoi vous attendre.",
-    "jurisdictions": "Juridictions",
-    "jurisdictionsText": "Basée en Ontario et membre du Barreau de l'Ontario. Nous servons nos clients en français et en anglais.",
-    "growing": "Une équipe en croissance",
-    "growingText": "Derenoncourt Droit S.R.L. est en pleine croissance. Nous bâtissons une équipe de professionnels juridiques dévoués, engagés à offrir des services juridiques accessibles et transfrontaliers."
-  },
   "Services": {
     "title": "Nos services",
     "subtitle": "Tarification claire. Pas de surprises.",
     "freeConsultation": "Consultation initiale gratuite",
-    "freeConsultationDesc": "Une rencontre sans obligation pour comprendre vos besoins juridiques et comment nous pouvons vous aider.",
+    "freeConsultationDesc": "Une rencontre sans obligation pour comprendre vos besoins.",
     "flatFeeTitle": "Forfaits à tarif fixe",
     "hourlyTitle": "Tarifs horaires compétitifs",
-    "hourlyDesc": "Pour les dossiers complexes nécessitant un suivi continu, nous offrons des tarifs horaires bien en dessous de la moyenne du marché. Vous recevrez toujours une estimation claire avant que nous commencions.",
+    "hourlyDesc": "Pour les dossiers complexes, nos tarifs restent bien en dessous de la moyenne.",
     "packages": {
       "incorporation": {
         "title": "Constitution en société",
-        "description": "Constitution fédérale ou provinciale, statuts, résolutions initiales et mise en place du livre des minutes."
+        "description": "Constitution, statuts, résolutions initiales et livre des minutes."
       },
       "contractReview": {
         "title": "Révision de contrats",
-        "description": "Révision approfondie et annotation de contrats commerciaux, ententes de confidentialité et contrats de service."
+        "description": "Révision approfondie de contrats commerciaux et ententes."
       },
       "trademark": {
         "title": "Dépôt de marque de commerce",
-        "description": "Recherche de marque canadienne, préparation de la demande et dépôt auprès de l'OPIC."
+        "description": "Recherche, préparation et dépôt auprès de l'OPIC."
       },
       "realEstate": {
         "title": "Clôture immobilière",
-        "description": "Clôture d'achat ou de vente résidentielle, examen des titres et préparation des documents."
+        "description": "Clôture résidentielle, examen des titres et préparation des documents."
       }
     },
     "contactForPricing": "Contactez-nous pour les tarifs",
@@ -181,8 +368,8 @@
       "message": "Message",
       "submit": "Envoyer le message",
       "sending": "Envoi en cours...",
-      "success": "Message envoyé avec succès! Nous vous contacterons sous peu.",
-      "error": "Une erreur est survenue. Veuillez réessayer ou nous appeler directement."
+      "success": "Message envoyé! Nous vous contacterons sous peu.",
+      "error": "Erreur. Veuillez réessayer ou nous appeler."
     },
     "info": {
       "phone": "Téléphone",
@@ -191,71 +378,63 @@
       "hours": "Heures d'ouverture",
       "hoursValue": "Lundi – Vendredi, 9h00 – 17h00 HE"
     },
-    "cta": "Réserver votre consultation gratuite"
+    "cta": "Prendre rendez-vous"
   },
-  "Footer": {
-    "description": "Services juridiques bilingues en Ontario. Accessibles, transparents et dévoués à vos droits.",
-    "practiceAreas": "Domaines de pratique",
-    "quickLinks": "Liens rapides",
-    "legal": "Juridique",
-    "privacyPolicy": "Politique de confidentialité",
-    "termsOfService": "Conditions d'utilisation",
-    "disclaimer": "Avis juridique",
-    "copyright": "© {year} Derenoncourt Droit S.R.L.. Tous droits réservés.",
-    "barNotice": "Marie Goëthie Derenoncourt — Membre du Barreau de l'Ontario",
-    "disclaimerNotice": "Ce site Web est à titre informatif seulement et ne constitue pas un avis juridique. Aucune relation avocat-client n'est créée par la visite de ce site."
+  "Testimonials": {
+    "title": "Ce que disent nos clients",
+    "subtitle": "La confiance bâtie par les résultats"
   },
   "Disclaimer": {
     "title": "Avis juridique",
     "noRelationship": "Aucune relation avocat-client",
-    "noRelationshipText": "Visiter ce site Web, envoyer une demande via le formulaire de contact ou communiquer avec Derenoncourt Droit S.R.L. par quelque moyen que ce soit ne crée pas de relation avocat-client. Une relation avocat-client n'est établie que par la signature d'une lettre de mandat.",
+    "noRelationshipText": "Visiter ce site ne crée pas de relation avocat-client.",
     "results": "Aucune garantie de résultats",
-    "resultsText": "Les résultats passés ne garantissent pas les résultats futurs. Chaque affaire juridique est unique et les résultats dépendent des faits et circonstances spécifiques de chaque cas.",
+    "resultsText": "Les résultats passés ne garantissent pas les résultats futurs.",
     "informational": "À titre informatif seulement",
-    "informationalText": "Le contenu de ce site Web est fourni à des fins d'information générale uniquement et ne constitue pas un avis juridique. Vous devriez consulter un avocat qualifié pour obtenir des conseils adaptés à votre situation.",
+    "informationalText": "Le contenu de ce site est fourni à des fins d'information générale.",
     "jurisdiction": "Portée juridictionnelle",
-    "jurisdictionText": "Marie Goëthie Derenoncourt est membre du Barreau de l'Ontario.",
+    "jurisdictionText": "Goethie Derenoncourt est membre du Barreau de l'Ontario.",
     "pricing": "Avis concernant la tarification",
-    "pricingText": "Les tarifs fixes s'appliquent aux services standards spécifiés uniquement. Les dossiers complexes peuvent nécessiter des devis personnalisés basés sur la portée et la complexité. Tous les honoraires seront clairement communiqués et convenus avant le début de tout travail."
+    "pricingText": "Les tarifs fixes s'appliquent aux services standards. Les dossiers complexes peuvent nécessiter des devis personnalisés."
   },
   "Privacy": {
     "title": "Politique de confidentialité",
     "lastUpdated": "Dernière mise à jour : {date}",
-    "intro": "Derenoncourt Droit S.R.L. (« nous ») s'engage à protéger votre vie privée. Cette politique de confidentialité décrit comment nous recueillons, utilisons et protégeons vos renseignements personnels.",
+    "intro": "Derenoncourt Droit S.R.L. s'engage à protéger votre vie privée.",
     "collection": "Renseignements recueillis",
-    "collectionText": "Nous recueillons les renseignements que vous fournissez volontairement via notre formulaire de contact : votre nom, adresse courriel, numéro de téléphone et les détails de votre demande juridique. Nous recueillons également des données analytiques de base sur les visites du site Web à l'aide d'analyses respectueuses de la vie privée.",
+    "collectionText": "Nous recueillons les renseignements fournis via notre formulaire de contact.",
     "use": "Utilisation de vos renseignements",
-    "useText": "Nous utilisons vos renseignements pour répondre à vos demandes, planifier des consultations et fournir des services juridiques. Nous ne vendons, ne louons ni ne partageons vos renseignements personnels avec des tiers, sauf si la loi l'exige.",
+    "useText": "Nous utilisons vos renseignements pour répondre à vos demandes et fournir des services.",
     "protection": "Protection des données",
-    "protectionText": "Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos renseignements personnels. Cependant, aucune méthode de transmission électronique ou de stockage n'est sécuritaire à 100 %.",
+    "protectionText": "Nous mettons en œuvre des mesures de sécurité appropriées.",
     "rights": "Vos droits",
-    "rightsText": "En vertu de la LPRPDE (Canada), vous avez le droit d'accéder à vos renseignements personnels, de les corriger et d'en demander la suppression. Pour exercer ces droits, contactez notre responsable de la protection de la vie privée.",
+    "rightsText": "En vertu de la LPRPDE, vous avez le droit d'accéder à vos renseignements.",
     "cookies": "Témoins (cookies)",
-    "cookiesText": "Nous utilisons uniquement des témoins essentiels au fonctionnement du site Web. Les témoins analytiques nécessitent votre consentement explicite et peuvent être refusés sans affecter votre utilisation du site.",
+    "cookiesText": "Nous utilisons uniquement des témoins essentiels.",
     "officer": "Responsable de la protection de la vie privée",
-    "officerText": "Marie Goëthie Derenoncourt agit comme responsable de la protection de la vie privée. Pour les demandes liées à la confidentialité, contactez-nous aux coordonnées fournies sur notre page Contact.",
+    "officerText": "Goethie Derenoncourt agit comme responsable.",
     "changes": "Modifications à cette politique",
-    "changesText": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Les modifications seront publiées sur cette page avec une date de révision mise à jour."
+    "changesText": "Nous pouvons mettre à jour cette politique de temps à autre."
   },
   "Resources": {
     "title": "Actualités juridiques et ressources",
-    "subtitle": "Restez informé des derniers développements juridiques pertinents au droit canadien.",
-    "noArticles": "Aucun article disponible pour le moment. Veuillez revenir plus tard."
+    "subtitle": "Restez informé des derniers développements juridiques.",
+    "noArticles": "Aucun article disponible. Veuillez revenir plus tard."
   },
   "Terms": {
     "title": "Conditions d'utilisation",
     "lastUpdated": "Dernière mise à jour : {date}",
     "acceptance": "Acceptation des conditions",
-    "acceptanceText": "En accédant et en utilisant ce site Web, vous acceptez d'être lié par ces conditions d'utilisation.",
+    "acceptanceText": "En accédant à ce site, vous acceptez ces conditions.",
     "use": "Utilisation du site Web",
-    "useText": "Ce site Web est fourni à des fins d'information uniquement. Le contenu ne constitue pas un avis juridique et ne devrait pas être considéré comme tel.",
+    "useText": "Ce site est fourni à des fins d'information uniquement.",
     "ip": "Propriété intellectuelle",
-    "ipText": "Tout le contenu de ce site Web, y compris le texte, les graphiques, les logos et le design, est la propriété de Derenoncourt Droit S.R.L. et est protégé par les lois applicables en matière de propriété intellectuelle.",
+    "ipText": "Tout le contenu est la propriété de Derenoncourt Droit S.R.L.",
     "limitation": "Limitation de responsabilité",
-    "limitationText": "Derenoncourt Droit S.R.L. ne sera pas responsable des dommages découlant de l'utilisation de ce site Web ou des informations qu'il contient.",
+    "limitationText": "Derenoncourt Droit S.R.L. ne sera pas responsable des dommages.",
     "governing": "Droit applicable",
-    "governingText": "Ces conditions sont régies par les lois de la province de l'Ontario et les lois fédérales du Canada qui s'y appliquent.",
+    "governingText": "Ces conditions sont régies par les lois de l'Ontario.",
     "changes": "Modifications aux conditions",
-    "changesText": "Nous nous réservons le droit de modifier ces conditions à tout moment. Les modifications prennent effet immédiatement dès leur publication."
+    "changesText": "Nous nous réservons le droit de modifier ces conditions."
   }
 }
