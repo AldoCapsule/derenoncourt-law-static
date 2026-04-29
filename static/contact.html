@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Derenoncourt Law LLP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">Derenoncourt <span>Law</span><span class="logo__llp">LLP</span></a>
+      <nav class="nav__list">
+        <a href="expertise.html" class="nav__link" data-en>Expertise</a>
+        <a href="expertise.html" class="nav__link" data-fr>Expertise</a>
+        <a href="about.html" class="nav__link" data-en>Team</a>
+        <a href="about.html" class="nav__link" data-fr>Équipe</a>
+        <a href="resources.html" class="nav__link" data-en>Insights</a>
+        <a href="resources.html" class="nav__link" data-fr>Perspectives</a>
+        <a href="contact.html" class="nav__link" data-en>Contact</a>
+        <a href="contact.html" class="nav__link" data-fr>Contact</a>
+      </nav>
+      <div class="header__actions">
+        <div class="lang-toggle">
+          <button class="lang-toggle__btn lang-toggle__btn--active" data-lang="en" data-en>EN</button>
+          <button class="lang-toggle__btn" data-lang="fr" data-fr>FR</button>
+        </div>
+        <a href="contact.html" class="btn btn--calendly hide-mobile" data-en>Schedule a Consultation</a>
+        <a href="contact.html" class="btn btn--calendly hide-mobile" data-fr>Prendre rendez-vous</a>
+        <button class="hamburger" aria-label="Open menu"><span class="hamburger__line"></span><span class="hamburger__line"></span><span class="hamburger__line"></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav">
+    <button class="mobile-nav__close" aria-label="Close menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+    <div class="mobile-nav__list">
+      <a href="index.html" class="mobile-nav__link" data-en>Home</a>
+      <a href="index.html" class="mobile-nav__link" data-fr>Accueil</a>
+      <a href="expertise.html" class="mobile-nav__link" data-en>Expertise</a>
+      <a href="expertise.html" class="mobile-nav__link" data-fr>Expertise</a>
+      <a href="about.html" class="mobile-nav__link" data-en>Team</a>
+      <a href="about.html" class="mobile-nav__link" data-fr>Équipe</a>
+      <a href="resources.html" class="mobile-nav__link" data-en>Insights</a>
+      <a href="resources.html" class="mobile-nav__link" data-fr>Perspectives</a>
+      <a href="contact.html" class="mobile-nav__link" data-en>Contact</a>
+      <a href="contact.html" class="mobile-nav__link" data-fr>Contact</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-header__title" data-en>Contact Us</h1>
+        <h1 class="page-header__title" data-fr>Contactez-nous</h1>
+        <p class="page-header__desc" data-en>We'd love to hear from you</p>
+        <p class="page-header__desc" data-fr>Nous serions ravis de vous entendre</p>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container">
+        <div class="contact__grid">
+          <!-- Contact Form -->
+          <form class="contact__form" action="#" method="POST">
+            <div class="form__group">
+              <label class="form__label" data-en>Full Name <span class="form__required">*</span></label>
+              <label class="form__label" data-fr>Nom complet <span class="form__required">*</span></label>
+              <input type="text" name="name" class="form__input" required>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" data-en>Email Address <span class="form__required">*</span></label>
+              <label class="form__label" data-fr>Adresse courriel <span class="form__required">*</span></label>
+              <input type="email" name="email" class="form__input" required>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" data-en>Phone Number</label>
+              <label class="form__label" data-fr>Numéro de téléphone</label>
+              <input type="tel" name="phone" class="form__input">
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" data-en>Practice Area <span class="form__required">*</span></label>
+              <label class="form__label" data-fr>Domaine de pratique <span class="form__required">*</span></label>
+              <select name="practice-area" class="form__select" required>
+                <option value="" data-en>Select an area</option>
+                <option value="" data-fr>Sélectionnez un domaine</option>
+                <option value="privacy" data-en>Privacy & Data Compliance</option>
+                <option value="privacy" data-fr>Vie privée et conformité</option>
+                <option value="tech" data-en>Cross-Border Tech & Commercial</option>
+                <option value="tech" data-fr>Technologie transfrontalière</option>
+                <option value="immigration" data-en>Immigration</option>
+                <option value="immigration" data-fr>Immigration</option>
+                <option value="other" data-en>Other</option>
+                <option value="other" data-fr>Autre</option>
+              </select>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" data-en>Preferred Language</label>
+              <label class="form__label" data-fr>Langue préférée</label>
+              <select name="language" class="form__select">
+                <option value="en">English</option>
+                <option value="fr">Français</option>
+              </select>
+            </div>
+
+            <div class="form__group">
+              <label class="form__label" data-en>Message <span class="form__required">*</span></label>
+              <label class="form__label" data-fr>Message <span class="form__required">*</span></label>
+              <textarea name="message" class="form__textarea" required></textarea>
+            </div>
+
+            <button type="submit" class="form__submit" data-en>Send Message</button>
+            <button type="submit" class="form__submit" data-fr>Envoyer le message</button>
+          </form>
+
+          <!-- Contact Info -->
+          <div class="contact__info">
+            <h2 class="contact__info-title" data-en>Contact Information</h2>
+            <h2 class="contact__info-title" data-fr>Informations de contact</h2>
+
+            <div class="info__item">
+              <div class="info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 16.94a2 2 0 004.14.18A11.94 11.94 0 0112 20.55a2 2 0 01.18 3.73z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="info__label" data-en>Phone</p>
+                <p class="info__label" data-fr>Téléphone</p>
+                <p class="info__value">+1 (416) 555-0123</p>
+              </div>
+            </div>
+
+            <div class="info__item">
+              <div class="info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+              </div>
+              <div>
+                <p class="info__label" data-en>Email</p>
+                <p class="info__label" data-fr>Courriel</p>
+                <p class="info__value"><a href="mailto:info@derelaw.com" class="info__link">info@derelaw.com</a></p>
+              </div>
+            </div>
+
+            <div class="info__item">
+              <div class="info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </div>
+              <div>
+                <p class="info__label" data-en>Address</p>
+                <p class="info__label" data-fr>Adresse</p>
+                <p class="info__value" data-en>Toronto, Ontario, Canada</p>
+                <p class="info__value" data-fr>Toronto, Ontario, Canada</p>
+              </div>
+            </div>
+
+            <div class="info__item">
+              <div class="info__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+              <div>
+                <p class="info__label" data-en>Office Hours</p>
+                <p class="info__label" data-fr>Heures d'ouverture</p>
+                <p class="info__value" data-en>Monday – Friday, 9:00 AM – 5:00 PM ET</p>
+                <p class="info__value" data-fr>Lundi – Vendredi, 9h00 – 17h00 HE</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Calendly CTA -->
+        <div class="text-center mt-8">
+          <h2 class="cta__title" data-en>Or schedule a consultation directly</h2>
+          <h2 class="cta__title" data-fr>Ou prenez rendez-vous directement</h2>
+          <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Y0aRKh2LuJMuWq-C1nmssovlovkjxAI7hAVlm2PtKwT8g-w9UJdI7iDqAcIb4kenAPkt4eAEt" class="btn btn--calendly" target="_blank" rel="noopener" data-en>Schedule via Google Calendar</a>
+          <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ3Y0aRKh2LuJMuWq-C1nmssovlovkjxAI7hAVlm2PtKwT8g-w9UJdI7iDqAcIb4kenAPkt4eAEt" class="btn btn--calendly" target="_blank" rel="noopener" data-fr>Réserver via Google Calendar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="footer__logo">Derenoncourt <span>Law</span> LLP</div>
+          <p class="footer__desc" data-en>Specialized counsel in Privacy, Tech, and Immigration. Licensed in Ontario.</p>
+          <p class="footer__desc" data-fr>Conseils spécialisés en vie privée, technologie et immigration. Membre du Barreau de l'Ontario.</p>
+        </div>
+        <div>
+          <h4 class="footer__title" data-en>Navigation</h4>
+          <h4 class="footer__title" data-fr>Navigation</h4>
+          <ul class="footer__list">
+            <li><a href="expertise.html" class="footer__link" data-en>Expertise</a></li>
+            <li><a href="expertise.html" class="footer__link" data-fr>Expertise</a></li>
+            <li><a href="about.html" class="footer__link" data-en>Team</a></li>
+            <li><a href="about.html" class="footer__link" data-fr>Équipe</a></li>
+            <li><a href="resources.html" class="footer__link" data-en>Insights</a></li>
+            <li><a href="resources.html" class="footer__link" data-fr>Perspectives</a></li>
+            <li><a href="contact.html" class="footer__link" data-en>Contact</a></li>
+            <li><a href="contact.html" class="footer__link" data-fr>Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title" data-en>Contact</h4>
+          <h4 class="footer__title" data-fr>Contact</h4>
+          <ul class="footer__list">
+            <li class="footer__link">Toronto, Ontario</li>
+            <li><a href="mailto:info@derelaw.com" class="footer__link">info@derelaw.com</a></li>
+            <li><a href="tel:+14165550123" class="footer__link">+1 (416) 555-0123</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div class="footer__legal">
+          <a href="privacy.html" class="footer__legal-link" data-en>Privacy Policy</a>
+          <a href="privacy.html" class="footer__legal-link" data-fr>Politique de confidentialité</a>
+          <a href="terms.html" class="footer__legal-link" data-en>Terms of Service</a>
+          <a href="terms.html" class="footer__legal-link" data-fr>Conditions d'utilisation</a>
+          <a href="disclaimer.html" class="footer__legal-link" data-en>Disclaimer</a>
+          <a href="disclaimer.html" class="footer__legal-link" data-fr>Avis juridique</a>
+        </div>
+        <p class="footer__notice" data-en>© 2026 Derenoncourt Law LLP. All rights reserved.</p>
+        <p class="footer__notice" data-fr>© 2026 Derenoncourt Droit S.R.L. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
